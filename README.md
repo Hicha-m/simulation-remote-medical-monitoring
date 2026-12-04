@@ -19,6 +19,7 @@ Le périmètre porte sur le monitorage hospitalier. La réanimation adulte polyv
 4. [Dossier de référence du monitorage hospitalier](docs/analyse/monitorage-hospitalier/README.md) — connaissance du domaine, équipements, métiers, besoins et sources.
 5. [Pilotage et décisions](docs/analyse/monitorage-hospitalier/13-pilotage-projet/README.md) — état des décisions et historique des arbitrages.
 6. [Consignes de réalisation](docs/consignes/README.md) — méthode des phases futures.
+7. [Jeu de données de référence V1](data/reference-v1/README.md) — parcours MIMIC, fixtures synthétiques sur 6 lits et charge abstraite de 16 flux, provenance et outils de contrôle.
 
 ## Organisation documentaire
 
@@ -28,6 +29,7 @@ Le périmètre porte sur le monitorage hospitalier. La réanimation adulte polyv
 - **Recherche reproductible :** `docs/analyse/prompts/` conserve les prompts réutilisables ; un prompt n'est ni une preuve ni une décision.
 - **Archives historiques :** `docs/historique/` conserve l'exploration initiale du 18 novembre 2026. Elle est hors du parcours de lecture courant et ne doit être consultée que pour retracer l'origine d'une réflexion.
 - **Réalisation :** `docs/consignes/` décrit la méthode DEV → Docker → Metrics. Ces consignes ne signifient pas que le développement a commencé.
+- **Données de test :** `data/reference-v1/` contient un extrait MIMIC documenté et des fixtures synthétiques reproductibles ; ces dernières ne sont pas des données cliniques.
 
 Chaque dossier possède un README local qui décrit son rôle, ses documents et le contexte à charger pour une reprise autonome. Lire le README du dossier ciblé avant d'explorer ses fichiers.
 

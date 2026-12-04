@@ -98,6 +98,7 @@ Ce dossier est volontairement découpé par thème. Chaque document traite un su
 - [Cartographie hospitalière et architecture du SI](10-cadrage-fonctionnel/07-cartographie-hospitaliere-et-architecture-du-si.md) — bâtiments, étages, services, lits, centrales, réseau et systèmes partagés.
 - [Continuité électrique et fonctionnement dégradé](10-cadrage-fonctionnel/08-continuite-electrique-et-mode-degrade.md) — coupure de courant, batteries, onduleurs, groupe électrogène, panne réseau et tests PWR-01 à PWR-10.
 - [Référence fonctionnelle V1 — benchmark de centrales et jeux de données](10-cadrage-fonctionnel/09-reference-fonctionnelle-benchmark.md) — baseline candidate étayée par les centrales GE, Dräger et Mindray ainsi que par des données réelles de réanimation (Barcelona SICU) et de parcours patient (MIMIC-IV Demo).
+- [Jeu de données de référence V1](../../../data/reference-v1/README.md) — quatre mouvements MIMIC réutilisés, six lits de test reliés à la maquette, seize flux virtuels de charge et événements techniques synthétiques ; scripts de régénération et d'inspection.
 
 La réanimation adulte polyvalente est retenue comme premier périmètre clinique. La cible d'architecture est multi-services, avec centrales locales et supervision transversale ; les extensions prévues sont l'USC, la cardiologie avec télémétrie, les urgences / SAUV et la SSPI. La priorisation des 22 fonctionnalités et les règles d'accès TUT-06 sont enregistrées dans le cahier de décisions.
 

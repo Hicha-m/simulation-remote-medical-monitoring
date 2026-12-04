@@ -27,6 +27,10 @@ Ce dossier transforme l'analyse hospitalière en scénarios compréhensibles et 
 - Utiliser la référence fonctionnelle V1 comme point de départ documenté ; elle distingue capacités fabricants, données de recherche et propositions propres au projet.
 - Utiliser la priorisation F-01 à F-22 du [cahier de décisions](../13-pilotage-projet/01-questionnaire-tuteur.md#2-fonctionnalités-attendues--comportements-du-système) comme baseline fonctionnelle provisoire ; les fonctionnalités souhaitées pourront être réduites selon la charge et les résultats des essais.
 
+## Jeu de données de référence associé
+
+Le [jeu de données de référence V1](../../../../data/reference-v1/README.md) fournit des fixtures reproductibles : MAP-01 MIMIC-IV, six moniteurs synthétiques affectés aux six lits actuels de la maquette, et un test de charge distinct à seize flux virtuels sans lits physiques. Il inclut aussi un inspecteur pour vérifier les pistes d'un échantillon Barcelona SICU.
+
 ## Dossier spatial associé
 
 La maquette physique et la correspondance entre les parcours réels MIMIC-IV et les lits fictifs sont désormais dans [11 — Maquette de l'établissement](../11-maquette-etablissement/README.md).

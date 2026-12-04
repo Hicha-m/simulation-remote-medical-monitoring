@@ -1,0 +1,23 @@
+{
+  "dataset": "Barcelona SICU Signals",
+  "version": "1.0.0",
+  "doi": "10.13026/hgz9-s056",
+  "sourcePage": "https://physionet.org/content/barcelona-sicu-signals/1.0.0/",
+  "file": "vitals/vitals_00008.vital",
+  "fileUrl": "https://physionet.org/files/barcelona-sicu-signals/1.0.0/vitals/vitals_00008.vital",
+  "catalogueMetadata": {
+    "sessionId": 8,
+    "durationSeconds": 1962.7,
+    "durationMinutes": 32.7,
+    "tracks": 26,
+    "waveformTracks": 6,
+    "numericTracks": 20,
+    "fileSizeMB": 3.05
+  },
+  "selectionReason": "Compact catalogue candidate with both waveform and numeric tracks; selected by published metadata to keep the first local retrieval small.",
+  "trackNamesVerified": false,
+  "requiredNextAction": "Run scripts/reference-data/inspect_barcelona_sample.py on the downloaded .vital file and save its actual track inventory before using any specific signal.",
+  "anonymization": "Relative time only; no patient, bed or device identifiers; no re-identification key.",
+  "license": "CC BY 4.0",
+  "importantLimit": "This recording must not be joined to the MIMIC MAP-01 subject or assigned a patient/bed identity from its source."
+}
