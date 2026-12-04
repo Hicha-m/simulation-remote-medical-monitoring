@@ -326,7 +326,7 @@ Ces constats servent de connaissances de domaine. **Ils ne deviennent pas automa
 
 ## 9. Références principales
 
-Les identifiants renvoient au registre [05-sources](../../05-sources/README.md).
+Les identifiants renvoient au registre [05-sources](../05-sources/README.md).
 
 - **H02 / H128 — HAS (25 avril 2024)**, *Surveillance des patients en service de soins critiques. Une veille sans faille pour qu'aucun patient ne défaille*. Retour d'expérience sur trois événements indésirables et rappel des conditions d'organisation de la surveillance.
 - **H33 / H95 / H129 — ANSM (septembre 2019)**, *Gestion des alarmes des dispositifs médicaux dans les établissements de santé*. Enquête auprès de 631 services de 318 établissements, réalisée en 2017.
