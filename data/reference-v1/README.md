@@ -53,6 +53,8 @@ Les scripts ne nécessitent que la bibliothèque standard Python pour les fixtur
 
 ### Contrat des observations synthétiques
 
+Les codes de pression systolique et diastolique ne précisent volontairement pas la méthode de mesure. La cadence d'émission d'une observation par seconde est artificielle et sert uniquement à tester le transport ; elle ne signifie pas qu'une pression par brassard est mesurée chaque seconde, ni qu'un moniteur réel publie toutes ces valeurs à cette cadence.
+
 Chaque ligne est une observation paramétrique distincte :
 
 - `scenario_id`, `sequence`, `offset_seconds` ;
