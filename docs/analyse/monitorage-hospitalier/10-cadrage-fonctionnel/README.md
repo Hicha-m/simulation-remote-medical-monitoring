@@ -15,6 +15,7 @@ Ce dossier transforme l'analyse hospitalière en scénarios compréhensibles et 
 6. [Points critiques, stratégie de test et acceptation](06-points-critiques-et-criteres-acceptation.md)
 7. [Cartographie hospitalière et architecture du SI](07-cartographie-hospitaliere-et-architecture-du-si.md)
 8. [Continuité électrique et fonctionnement dégradé](08-continuite-electrique-et-mode-degrade.md)
+9. [Référence fonctionnelle V1 — benchmark de centrales et jeux de données](09-reference-fonctionnelle-benchmark.md) — comparaison GE/Dräger/Mindray, scénario multi-patients, données Barcelona/MIMIC et baseline candidate.
 
 ## Proposition de lecture
 
@@ -23,6 +24,7 @@ Ce dossier transforme l'analyse hospitalière en scénarios compréhensibles et 
 - Définir ensuite les appareils et les contrats logiques de données.
 - Formaliser les workflows avant de choisir le découpage technique.
 - Utiliser les points critiques comme base de la stratégie de test.
+- Utiliser la référence fonctionnelle V1 comme point de départ documenté ; elle distingue capacités fabricants, données de recherche et propositions propres au projet.
 - Utiliser la priorisation F-01 à F-22 du [cahier de décisions](../13-pilotage-projet/01-questionnaire-tuteur.md#2-fonctionnalités-attendues--comportements-du-système) comme baseline fonctionnelle provisoire ; les fonctionnalités souhaitées pourront être réduites selon la charge et les résultats des essais.
 
 ## Dossier spatial associé
