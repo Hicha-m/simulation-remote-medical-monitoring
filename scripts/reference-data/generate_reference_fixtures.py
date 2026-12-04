@@ -27,8 +27,8 @@ HEADER = [
 PARAMETERS = [
     ("heart-rate", "bpm"),
     ("spo2", "%"),
-    ("nibp-systolic", "mm[Hg]"),
-    ("nibp-diastolic", "mm[Hg]"),
+    ("blood-pressure-systolic", "mm[Hg]"),
+    ("blood-pressure-diastolic", "mm[Hg]"),
     ("respiratory-rate", "/min"),
 ]
 REA_BEDS = [f"REA-BED-{i:02d}" for i in range(1, 7)]
