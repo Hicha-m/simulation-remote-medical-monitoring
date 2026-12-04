@@ -78,7 +78,7 @@ Télécharger seulement cet enregistrement (pas l'archive de 80 GB) :
 
 ```bash
 mkdir -p data/reference-v1/barcelona
-curl -L 'https://physionet.org/files/barcelona-sicu-signals/1.0.0/vitals/vitals_00008.vital' \\
+curl -L 'https://physionet.org/files/barcelona-sicu-signals/1.0.0/vitals/vitals_00008.vital' \
   -o data/reference-v1/barcelona/vitals_00008.vital
 ```
 
@@ -86,7 +86,7 @@ Puis inspecter les pistes réelles :
 
 ```bash
 python3 -m pip install vitaldb
-python3 scripts/reference-data/inspect_barcelona_sample.py \\
+python3 scripts/reference-data/inspect_barcelona_sample.py \
   --file data/reference-v1/barcelona/vitals_00008.vital
 ```
 
