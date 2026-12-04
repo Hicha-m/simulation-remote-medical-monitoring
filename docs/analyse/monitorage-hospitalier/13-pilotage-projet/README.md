@@ -56,3 +56,9 @@ La référence Intern inclut une phase VM intermédiaire ; elle n'est pas obliga
 | DIR-08 | Répartition de l'équipe | À décider par Hicham, Omar et Nawfel. |
 | DIR-09 | Séquence DEV → Docker → Metrics | Séquence retenue ; planning recalé au 25 novembre avec échéance au 8 janvier. |
 | DIR-10 | CI/CD | À mettre en place dès DEV, puis enrichir avec Docker et Metrics. |
+## Contexte pour une reprise autonome
+
+**Rôle :** point de référence pour l'état des questions, décisions et arbitrages de l'équipe.  
+**Fichiers faisant autorité :** `01-questionnaire-tuteur.md` décrit la baseline courante ; `04-strategies-et-arbitrages-critiques.md` conserve les analyses et l'historique des arbitrages. Les autres fichiers traitent l'organisation, le planning et la soutenance.  
+**Règle :** ne pas reprendre une ancienne proposition comme décision. Vérifier son statut dans le cahier, préserver son historique et ne modifier une décision qu'après validation explicite de l'équipe.  
+**Synthèse :** tenir [docs/produit.md](../../../produit.md) cohérent avec les décisions retenues, sans le transformer en second journal de décisions.
