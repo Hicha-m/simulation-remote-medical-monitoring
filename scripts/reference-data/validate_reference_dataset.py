@@ -34,7 +34,7 @@ def validate_six_bed_fixture() -> list[str]:
     rows = read_csv(path)
     expected_beds = {f"REA-BED-{i:02d}" for i in range(1, 7)}
     expected_parameters = {
-        "heart-rate", "spo2", "nibp-systolic", "nibp-diastolic", "respiratory-rate"
+        "heart-rate", "spo2", "blood-pressure-systolic", "blood-pressure-diastolic", "respiratory-rate"
     }
 
     require(len(rows) == 1800, f"REF-REA-6: expected 1800 rows, got {len(rows)}")
