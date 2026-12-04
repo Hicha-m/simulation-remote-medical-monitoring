@@ -1,7 +1,9 @@
 # 07 — Questions ouvertes et journal des décisions
 
 **Version :** 0.1 — **Date :** 18 novembre 2026  
-**Statut :** backlog de recherche ; aucune décision fonctionnelle ou technique validée.
+**Statut :** photographie historique du backlog de recherche au 18 novembre 2026. Ce document n'est plus le registre des décisions courantes ; consulter le [cahier de décisions actuel](monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md) et le [journal d'arbitrages](monitorage-hospitalier/13-pilotage-projet/04-strategies-et-arbitrages-critiques.md).
+
+> **Note de lecture :** la mention ci-dessous selon laquelle aucune décision n'était validée décrit l'état au moment de la rédaction initiale. Elle ne décrit pas l'état actuel du projet.
 
 ## 1. Questions bloquantes sur le périmètre
 
