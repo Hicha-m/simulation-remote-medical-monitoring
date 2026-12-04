@@ -211,3 +211,11 @@ Les bases de recherche ci-dessous sont issues de véritables environnements hosp
 | H131 | [IHE Devices / Patient Care Device](https://www.ihe.net/ihe_domains/devices/) et [IHE PCD Technical Framework — DEC](https://www.ihe.net/uploadedFiles/Documents/PCD/IHE_PCD_TF_Rev9-0_Vol1_FT_2019-12-12.pdf) | Profil d'intégration | Intégration de données multi-fabricants depuis les dispositifs de soins vers les applications d'entreprise ; le domaine couvre aussi la communication et la gestion des alarmes. |
 | H135 | [Commission européenne — MDCG 2019-11 Rev.1, juin 2025](https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=mdcg_2019_11_en.pdf) | Guide européen de qualification/classification | Analyse de la qualification d'un logiciel comme logiciel dispositif médical selon sa finalité prévue et ses fonctions ; guidance non juridiquement contraignante. |
 | H136 | [Ministère de la Santé — Le parcours du patient et le dossier patient](https://sante.gouv.fr/professionnels/gerer-un-etablissement-de-sante-medico-social/financement/facturation-des-soins-en-etablissement-de-sante-11524/article/partie-2-le-parcours-du-patient-et-la-facturation-de-ses-soins) | Source institutionnelle française | Présente le dossier patient à l'admission et la distinction entre volet administratif et volet médical. Pour toute interprétation juridique, vérifier les textes consolidés applicables à la date considérée. |
+
+## Contexte pour une reprise autonome
+
+**Rôle :** registre des sources utilisées par le dossier de monitorage hospitalier.  
+**Utilisation :** conserver les identifiants de source, la nature du document, ce qu'il permet d'établir et ses limites. Vérifier la version et la date d'une source avant de l'utiliser pour une décision actuelle.  
+**Autorité :** une source appuie une affirmation précise ; elle ne décide pas du périmètre du produit. Les documents de recherche doivent citer les identifiants de ce registre.  
+**Point de vigilance :** distinguer les textes officiels, normes, publications, documentations fabricants et retours d'expérience.
+
