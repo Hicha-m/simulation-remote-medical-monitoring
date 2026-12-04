@@ -39,3 +39,9 @@ Chaque nouvelle recherche importante devra ajouter une entrée indiquant :
 - les faits nouveaux ;
 - les questions restant ouvertes ;
 - les documents modifiés.
+## Contexte pour une reprise autonome
+
+**Rôle :** archive des prompts utilisés pour lancer ou reproduire des recherches.  
+**À lire :** commence par le [README parent](../README.md), puis choisis uniquement le prompt correspondant à la question étudiée.  
+**Autorité :** le texte d'un prompt ne constitue jamais une source, un fait validé ou une décision de l'équipe. Les résultats doivent être vérifiés puis référencés dans le document de recherche approprié.  
+**Lien produit :** [définition du produit](../../produit.md).
