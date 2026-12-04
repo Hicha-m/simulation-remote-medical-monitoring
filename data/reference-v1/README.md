@@ -46,6 +46,7 @@ Depuis la racine du dépôt :
 ```bash
 python3 scripts/reference-data/generate_reference_fixtures.py
 python3 scripts/reference-data/generate_reference_fixtures.py --check
+python3 scripts/reference-data/validate_reference_dataset.py
 ```
 
 Les scripts ne nécessitent que la bibliothèque standard Python pour les fixtures synthétiques. Le générateur régénère les trois CSV synthétiques avec les mêmes identifiants, valeurs, ordre et séquences. Le validateur contrôle également la cohérence du parcours MIMIC, les six lits présents dans la maquette, l'absence de lit sur les seize flux de charge, les événements techniques et les métadonnées/licences.
