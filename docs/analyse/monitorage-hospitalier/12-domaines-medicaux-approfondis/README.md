@@ -44,3 +44,9 @@ Les fréquences citées sont celles des jeux de données nommés, et non des cad
 - Profondeur de l'intégration au dossier patient.
 - Modèle d'alarme et rôles de réception.
 - Finalité prévue du logiciel et éventuelle qualification réglementaire.
+## Contexte pour une reprise autonome
+
+**Rôle :** approfondir les paramètres, signaux, qualité des mesures, alarmes et informations patient nécessaires à la compréhension du domaine.  
+**À lire :** [README du dossier hospitalier](../README.md), puis uniquement le thème médical lié à la tâche.  
+**Limite :** ce dossier n'est pas un protocole de soins. Ne pas inventer de valeurs de référence, de seuils ou de conduites médicales ; demander une source ou une validation compétente.  
+**Lien produit :** les paramètres et comportements finalement retenus devront être explicitement inscrits dans [la définition du produit](../../../produit.md) et le cahier de décisions.
