@@ -29,7 +29,7 @@ Ce dossier transforme l'analyse hospitalière en scénarios compréhensibles et 
 
 ## Jeu de données de référence associé
 
-Le [jeu de données de référence V1](../../../data/reference-v1/README.md) fournit des fixtures reproductibles : MAP-01 MIMIC-IV, six moniteurs synthétiques affectés aux six lits actuels de la maquette, et un test de charge distinct à seize flux virtuels sans lits physiques. Il inclut aussi un inspecteur pour vérifier les pistes d'un échantillon Barcelona SICU.
+Le [jeu de données de référence V1](../../../../data/reference-v1/README.md) fournit des fixtures reproductibles : MAP-01 MIMIC-IV, six moniteurs synthétiques affectés aux six lits actuels de la maquette, et un test de charge distinct à seize flux virtuels sans lits physiques. Il inclut aussi un inspecteur pour vérifier les pistes d'un échantillon Barcelona SICU.
 
 ## Dossier spatial associé
 
