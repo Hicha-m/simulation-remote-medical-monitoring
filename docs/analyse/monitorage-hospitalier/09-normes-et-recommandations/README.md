@@ -31,3 +31,8 @@ Identifier les normes techniques, textes réglementaires, référentiels frança
 L'utilisateur a confirmé le monitorage hospitalier. Le projet reste en phase d'analyse. Aucune technologie, norme de conformité ou architecture n'est choisie.
 
 Le projet vise un système logiciel de monitorage hospitalier à destination de simulation et de développement académique ; son éventuelle finalité d'utilisation clinique n'est pas établie. Il ne doit pas être raccordé à un patient, à un dispositif médical réel ou à un SIH en production sans autorisation, analyse de risques, validation clinique et clarification réglementaire. La qualification éventuelle au titre du MDR dépend de la finalité prévue et des fonctions effectivement développées.
+## Contexte pour une reprise autonome
+
+**Rôle :** cartographier les textes, normes, référentiels et recommandations susceptibles d'être pertinents pour le domaine étudié.  
+**À lire :** [README du dossier hospitalier](../README.md), puis le registre et les recommandations utiles à la tâche.  
+**Limite :** la présence d'une norme dans ce dossier ne signifie pas qu'elle est automatiquement obligatoire pour ce projet. Ne pas conclure à une conformité juridique ou réglementaire. Vérifier la version en vigueur et le champ d'application avant tout usage.
