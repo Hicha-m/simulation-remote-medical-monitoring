@@ -1,0 +1,33 @@
+# Documentation du projet
+
+Ce dossier distingue les connaissances sur le domaine, la définition du produit, les décisions de l'équipe et la méthode de réalisation.
+
+## Par où commencer ?
+
+- **Comprendre le produit :** [Définition du produit](produit.md). Synthèse en construction ; les questions ouvertes y restent visibles.
+- **Comprendre le domaine hospitalier :** [Dossier de référence — monitorage hospitalier](analyse/monitorage-hospitalier/README.md).
+- **Comprendre l'exploration initiale :** [Index de l'analyse](analyse/README.md).
+- **Retrouver les décisions et leur historique :** [Pilotage du projet](analyse/monitorage-hospitalier/13-pilotage-projet/README.md).
+- **Comprendre la méthode de réalisation prévue :** [Consignes DEV → Docker → Metrics](consignes/README.md).
+
+## Rôle et autorité des documents
+
+| Document | Rôle | Ne remplace pas |
+|---|---|---|
+| [produit.md](produit.md) | Synthèse du problème, des utilisateurs, du périmètre, du fonctionnement et des décisions produit. | Les preuves et le journal détaillé des décisions. |
+| [analyse/monitorage-hospitalier/](analyse/monitorage-hospitalier/README.md) | Référence de connaissance du domaine et des systèmes hospitaliers. | La définition du produit ou les décisions de l'équipe. |
+| [analyse/monitorage-hospitalier/13-pilotage-projet/](analyse/monitorage-hospitalier/13-pilotage-projet/README.md) | État courant des questions, décisions et arbitrages. | Les sources métier, médicales ou réglementaires. |
+| [analyse/](analyse/README.md) | Exploration initiale et prompts reproductibles. | L'état courant des décisions prises après cette exploration. |
+| [consignes/](consignes/README.md) | Méthode des phases de réalisation. | Une autorisation de commencer une phase non ouverte. |
+
+## Règles de lecture
+
+1. Lire le README du dossier avant d'ouvrir ses documents.
+2. Ne charger que les documents utiles à la tâche ; remonter vers les dossiers parents si nécessaire.
+3. Distinguer faits sourcés, déductions, hypothèses et décisions.
+4. En cas de divergence, vérifier la date et le statut, puis signaler le conflit.
+5. Les décisions officielles restent celles explicitement validées et consignées par l'équipe.
+
+## Phase actuelle
+
+Le projet est en **phase d'analyse**. La définition du produit et les décisions structurantes sont en cours de clarification. Les consignes DEV, Docker et Metrics décrivent les phases futures ; elles ne signifient pas que l'implémentation a commencé.
