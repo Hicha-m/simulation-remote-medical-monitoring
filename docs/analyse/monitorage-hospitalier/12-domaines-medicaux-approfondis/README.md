@@ -19,6 +19,7 @@ Ce dossier décrit ce qu'un système de monitorage peut recevoir, conserver et p
 4. [Gestion des alarmes par les soignants](04-gestion-alarmes-et-workflow-soignant.md) — détection, diffusion, prise en compte, intervention, escalade et relève.
 5. [Informations médicales associées au patient](05-contexte-medical-patient.md) — patient, séjour, unité, lit, session, identité et minimisation.
 6. [Pratiques françaises et environnement hospitalier](06-pratiques-francaises-etablissement.md) — identitovigilance, responsabilités, procédures, organisation et précautions réglementaires.
+7. [Cas réels de monitorage et données de terrain — comparaison internationale](07-cas-reels-et-donnees-de-terrain.md) — retours d'expérience HAS/ANSM, journaux de moniteurs, études de terrain et limites des comparaisons entre pays.
 
 ## Règles de lecture
 
