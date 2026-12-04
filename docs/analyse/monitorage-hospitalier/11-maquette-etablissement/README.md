@@ -48,3 +48,9 @@ Les deux fichiers JSON ci-dessus constituent la configuration versionnée à cha
 ## Règle essentielle
 
 La table MIMIC-IV transfers décrit des localisations physiques et des périodes, mais ne fournit pas le numéro de chambre ou le numéro de lit. Le système doit donc préserver le transfer_id source et stocker séparément l'emplacement synthétique alloué par la maquette [H111].
+## Contexte pour une reprise autonome
+
+**Rôle :** décrire l'établissement fictif, sa structure physique, ses lits et le mapping des parcours de recherche vers des emplacements synthétiques.  
+**À lire :** [README du dossier hospitalier](../README.md), puis ce README et les deux fichiers JSON de configuration avant de modifier la maquette.  
+**Source machine-readable :** `facility-map-v1.json` décrit la carte fictive ; `mimic-transfer-mapping-v1.json` décrit les correspondances déterministes des parcours. Ne pas confondre les emplacements fictifs avec des données observées dans MIMIC-IV.  
+**Limite :** cette maquette n'est pas le plan d'un établissement réel.
