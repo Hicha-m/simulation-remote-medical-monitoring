@@ -36,3 +36,9 @@ La maquette physique et la correspondance entre les parcours réels MIMIC-IV et 
 - Les seuils, alarmes et conduites à tenir médicales ne sont pas validés ici et doivent provenir de sources documentées ou d'une validation professionnelle.
 - Une fonction décrite par un fabricant n'est pas nécessairement déployée dans tous les hôpitaux.
 - Le logiciel décrit ici ne doit pas être considéré comme un dispositif clinique validé ni être connecté à un patient réel sans autorisations et validations préalables.
+## Contexte pour une reprise autonome
+
+**Rôle :** relier les observations métier à des parcours, besoins, contrats logiques et critères d'acceptation candidats.  
+**À lire :** [README du dossier hospitalier](../README.md), puis le workflow ou scénario visé.  
+**Autorité :** la baseline de priorisation F-01 à F-22 est dans le [cahier de décisions](../13-pilotage-projet/01-questionnaire-tuteur.md). Les documents de ce dossier détaillent et testent les hypothèses ; ils ne changent pas seuls les priorités.  
+**Limite :** les seuils cliniques et protocoles ne sont pas validés par un établissement partenaire.
