@@ -25,7 +25,8 @@ Le périmètre porte sur le monitorage hospitalier. La réanimation adulte polyv
 - **Connaissance du domaine :** `docs/analyse/monitorage-hospitalier/` conserve les recherches, faits documentés, sources et limites d'interprétation.
 - **Définition du produit :** `docs/produit.md` synthétise problème, utilisateurs, périmètre, fonctionnement et décisions majeures. Les éléments ouverts y restent visibles.
 - **Décisions de l'équipe :** `docs/analyse/monitorage-hospitalier/13-pilotage-projet/` conserve l'état courant et l'historique des arbitrages.
-- **Exploration initiale :** `docs/analyse/00-08` conserve les premiers travaux ; ces documents ne sont pas la référence des décisions actuelles.
+- **Recherche reproductible :** `docs/analyse/prompts/` conserve les prompts réutilisables ; un prompt n'est ni une preuve ni une décision.
+- **Archives historiques :** `docs/historique/` conserve l'exploration initiale du 18 novembre 2026. Elle est hors du parcours de lecture courant et ne doit être consultée que pour retracer l'origine d'une réflexion.
 - **Réalisation :** `docs/consignes/` décrit la méthode DEV → Docker → Metrics. Ces consignes ne signifient pas que le développement a commencé.
 
 Chaque dossier possède un README local qui décrit son rôle, ses documents et le contexte à charger pour une reprise autonome. Lire le README du dossier ciblé avant d'explorer ses fichiers.

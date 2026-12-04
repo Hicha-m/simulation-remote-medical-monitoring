@@ -12,10 +12,11 @@
 - Domaine et preuves : `docs/analyse/monitorage-hospitalier/` et ses sources.
 - Synthèse produit : `docs/produit.md`.
 - Décisions actuelles : cahier de décisions de `13-pilotage-projet/`.
-- Historique exploratoire : `docs/analyse/00-08` ; ne pas le traiter comme l'état actuel des décisions.
+- Archives initiales : `docs/historique/exploration-initiale/` ; consulter uniquement pour retracer le contexte d'origine, jamais comme état courant.
 - Méthode de réalisation : `docs/consignes/`.
 
 ## Règles de travail
+- Ne pas lire les archives historiques par défaut.
 - En phase ANALYSE, ne pas écrire de code applicatif ni lancer l'implémentation.
 - Distinguer fait sourcé, observation, hypothèse, décision provisoire et décision vérifiée.
 - Une suggestion ne devient pas une décision sans validation explicite de l'équipe.

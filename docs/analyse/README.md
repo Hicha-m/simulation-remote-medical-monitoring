@@ -1,43 +1,28 @@
-# Analyse et connaissance du domaine
+# Analyse du monitorage hospitalier
 
-**Statut :** dossier de recherche et d'exploration initiale. La phase actuelle du projet reste l'analyse.
+**Statut :** dossier de travail courant pour les recherches et clarifications liées au monitorage hospitalier. La phase actuelle du projet reste l'analyse.
 
-## Rôle de ce dossier
+## Parcours courant
 
-Ce répertoire conserve les recherches, définitions, comparaisons, questions et prompts utilisés pour comprendre le sujet. Il contient deux ensembles qui n'ont pas la même fonction :
+1. **[Monitorage hospitalier](monitorage-hospitalier/README.md)** : référence de connaissance du domaine. Elle rassemble les recherches spécialisées sur les environnements de soins, équipements, métiers, besoins, sources, architectures existantes, cybersécurité et domaines médicaux.
+2. **[Prompts](prompts/README.md)** : consignes réutilisables pour préparer ou reproduire une recherche ciblée. Un prompt n'est ni une preuve, ni une exigence, ni une décision.
 
-1. **[Monitorage hospitalier](monitorage-hospitalier/README.md)** : dossier de référence actuel pour la connaissance du domaine hospitalier étudié. Il rassemble les recherches spécialisées sur les environnements de soins, équipements, métiers, besoins, sources, architectures existantes, cybersécurité et domaines médicaux.
-2. **[Prompts](prompts/README.md)** : archive des consignes de recherche réutilisables. Un prompt n'est ni une preuve, ni une exigence, ni une décision.
-
-## Documents de l'exploration initiale
-
-Les fichiers numérotés ci-dessous ont été créés lors du cadrage initial du 18 novembre 2026. Ils restent utiles pour retrouver le raisonnement d'origine, mais certains contenus étaient établis avant le recentrage sur le monitorage hospitalier.
-
-| Document | Rôle historique |
-|---|---|
-| [00 — Cadrage et méthode](00-cadrage-et-methode.md) | Sujet transmis, premier périmètre envisagé et méthode d'analyse. |
-| [01 — Glossaire et domaine](01-glossaire-et-domaine.md) | Premières définitions et vocabulaire. |
-| [02 — Acteurs, parcours et scénarios](02-acteurs-parcours-et-scenarios.md) | Première cartographie générique des acteurs et parcours. |
-| [03 — Projets et briques existantes](03-projets-et-briques-existantes.md) | Benchmark initial de projets et outils. |
-| [04 — Marché et positionnement](04-marche-et-positionnement.md) | Première exploration de l'écosystème. |
-| [05 — Échelles et vision](05-echelles-et-vision.md) | Scénarios d'échelle étudiés au début. |
-| [06 — Sécurité et cadre réglementaire](06-securite-et-cadre-reglementaire.md) | Premier repérage sécurité et réglementation. |
-| [07 — Questions ouvertes et décisions](07-questions-ouvertes-et-decisions.md) | Questions initiales du 18 novembre ; ce n'est plus le registre des décisions courantes. |
-| [08 — Sources](08-sources.md) | Bibliographie de l'exploration initiale. |
-
-## Où trouver l'information actuelle ?
+## Où trouver les décisions et la définition du produit ?
 
 - **Définition et synthèse produit :** [../produit.md](../produit.md).
-- **Connaissance du monitorage hospitalier :** [monitorage-hospitalier/README.md](monitorage-hospitalier/README.md).
-- **Décisions courantes :** [questionnaire de cadrage](monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md).
+- **Décisions courantes :** [cahier de décisions](monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md).
 - **Historique des arbitrages :** [journal d'arbitrages](monitorage-hospitalier/13-pilotage-projet/04-strategies-et-arbitrages-critiques.md).
+
+## Archives de l'exploration initiale
+
+Les neuf documents préparatoires du 18 novembre 2026 ont été déplacés dans [docs/historique/exploration-initiale](../historique/exploration-initiale/README.md). Ils sont conservés pour retracer l'origine du travail et l'évolution du périmètre, mais **ne font pas partie du parcours de lecture courant**. Ne pas les charger par défaut et ne pas les utiliser comme source de l'état actuel du produit ou des décisions.
 
 ## Règles d'interprétation
 
-- Une information issue de ces documents doit conserver sa date, sa source et ses limites.
-- Une piste ou une comparaison issue de l'exploration initiale ne constitue pas une décision.
-- En cas de divergence avec les documents de cadrage plus récents, signaler le conflit et vérifier le statut auprès de l'équipe.
-- Les documents historiques ne doivent pas être supprimés uniquement parce que le périmètre a évolué ; ils permettent de retrouver l'origine des réflexions.
+- Une information issue des recherches doit conserver sa date, sa source et ses limites.
+- Une piste ou une comparaison ne constitue pas une décision.
+- En cas de divergence entre une recherche ancienne et un document courant, vérifier le statut et signaler le conflit ; ne pas choisir arbitrairement.
+- Les décisions officielles restent celles explicitement validées et consignées par l'équipe.
 
 ## Principes de prudence
 
