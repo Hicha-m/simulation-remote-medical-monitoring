@@ -45,7 +45,7 @@ Ces points sont des questions à instruire, pas des lacunes à combler arbitrair
 
 Le cadrage a été confirmé le 18 novembre 2026 : le projet porte sur le **monitorage hospitalier**. L'interprétation retenue est celle des patients pris en charge dans un établissement, avec des moniteurs au chevet, des centrales de surveillance, de la télémétrie hospitalière et des transferts entre unités selon les contextes retenus.
 
-La télésurveillance à domicile n'est pas le périmètre de référence. Le dossier spécialisé [monitorage-hospitalier](monitorage-hospitalier/README.md) devient la référence opérationnelle de l'analyse.
+La télésurveillance à domicile n'est pas le périmètre de référence. Le dossier spécialisé [monitorage-hospitalier](../../analyse/monitorage-hospitalier/README.md) devient la référence opérationnelle de l'analyse.
 
 Le choix du contexte hospitalier ne signifie pas que tous les services seront simulés. La sélection entre réanimation, bloc/SSPI, cardiologie/télémétrie, unités conventionnelles et urgences reste ouverte.
 
