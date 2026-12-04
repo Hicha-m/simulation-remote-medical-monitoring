@@ -4,8 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
-from collections import Counter, defaultdict
-from datetime import datetime
+from collections import Counter
 from pathlib import Path
 import sys
 
@@ -109,7 +108,7 @@ def validate_mimic_movements() -> list[str]:
     for previous, current in zip(rows, rows[1:]):
         if previous["outtime"] and current["intime"]:
             require(previous["outtime"] == current["intime"], "MAP-01: movement interval boundary mismatch")
-    require(rows[1]["source_careunit"] == "Trauma SICU (TSICU)", "MAP-01: source unit lost")
+    require(rows[1]["careunit"] == "Trauma SICU (TSICU)", "MAP-01: source unit lost")
     require(rows[1]["mapping_status"] == "functional-adaptation", "MAP-01: TSICU mapping caveat lost")
     discharge = rows[-1]
     require(discharge["eventtype"] == "discharge", "MAP-01: final movement is not discharge")
