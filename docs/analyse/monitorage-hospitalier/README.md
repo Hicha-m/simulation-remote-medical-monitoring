@@ -170,3 +170,16 @@ Ne jamais extrapoler une caractéristique produit à l'ensemble des hôpitaux. N
 - Utilisation de données patient réelles.
 
 Ces limites pourront être réexaminées si le sujet académique l'exige explicitement.
+
+## Rôle de référence et reprise autonome
+
+Ce répertoire est la **référence de connaissance du domaine** : il documente le monitorage hospitalier, les systèmes existants, les métiers, les parcours, les besoins candidats, les contraintes et les sources. Il ne constitue pas à lui seul la définition du produit ni le registre des décisions de l'équipe.
+
+Pour reprendre une tâche :
+1. lire [la définition du produit](../../produit.md) ;
+2. lire le README du sous-dossier concerné avant ses documents ;
+3. consulter les sources citées lorsqu'une affirmation est utilisée ou actualisée ;
+4. pour une décision du projet, revenir au [cahier de décisions](13-pilotage-projet/01-questionnaire-tuteur.md) et au [journal d'arbitrages](13-pilotage-projet/04-strategies-et-arbitrages-critiques.md).
+
+Les descriptions de fabricants, pratiques observées, recommandations et options techniques ne deviennent pas des exigences ou décisions sans validation explicite de l'équipe.
+

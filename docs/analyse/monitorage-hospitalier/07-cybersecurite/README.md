@@ -31,3 +31,9 @@
 
 
 Les cadres de sécurité applicables et recommandations françaises sont regroupés dans le [registre Normes et réglementation](../09-normes-et-recommandations/01-registre-normes-et-reglementation.md) et les [recommandations](../09-normes-et-recommandations/02-recommandations.md).
+## Contexte pour une reprise autonome
+
+**Rôle :** documenter les mécanismes de sécurité connus, incidents publics, risques et mesures de prévention/réponse.  
+**À lire :** [README du dossier hospitalier](../README.md), puis le scénario de menace concerné.  
+**Limite :** cette recherche n'est ni un audit de sécurité de notre application, ni une déclaration de conformité. Les obligations applicables dépendent du périmètre et de la finalité réels.  
+**Lien :** les textes et référentiels sont regroupés dans [09 — Normes et recommandations](../09-normes-et-recommandations/README.md).

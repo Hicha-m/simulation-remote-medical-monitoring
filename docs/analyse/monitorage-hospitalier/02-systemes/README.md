@@ -9,3 +9,11 @@
 
 - [Retour d'expérience CHU de Toulouse / BeneVision](06-retour-experience-chu-toulouse-benevision.md) — cas client hospitalier publié par Mindray, avec postes de visualisation déportés.
 - [Démonstrateur 5G de réanimation éphémère](07-demonstrateur-5g-hopital-de-campagne.md) — quatre lits de mannequins, moniteurs, respirateurs, routeurs 5G et centrale ; expérience non clinique.
+
+## Contexte pour une reprise autonome
+
+**Rôle :** décrire les moniteurs, centrales, systèmes de télémétrie et mécanismes d'intégration existants.  
+**À lire :** [README du dossier hospitalier](../README.md), puis le système ou fabricant pertinent.  
+**Limite :** les fonctionnalités annoncées par un fabricant décrivent son produit ; elles ne prouvent ni un déploiement universel ni un choix de notre équipe.  
+**Lien de conception :** les architectures, protocoles et variantes sont étudiés dans [06 — Architecture technique](../06-architecture-technique/README.md). Les choix du projet restent à décider dans [13 — Pilotage](../13-pilotage-projet/README.md).
+

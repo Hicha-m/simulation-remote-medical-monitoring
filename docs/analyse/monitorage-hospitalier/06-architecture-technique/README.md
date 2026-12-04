@@ -24,3 +24,9 @@ Comprendre les technologies qui composent les systèmes hospitaliers actuels, le
 
 
 Les normes liées au monitorage, aux réseaux, au logiciel et à la sécurité sont regroupées dans le [registre Normes et réglementation](../09-normes-et-recommandations/01-registre-normes-et-reglementation.md).
+## Contexte pour une reprise autonome
+
+**Rôle :** étudier les architectures et technologies publiquement documentées dans les systèmes hospitaliers existants.  
+**À lire :** [README du dossier hospitalier](../README.md), puis les documents correspondant au flux ou au composant étudié.  
+**Limite :** ce dossier décrit l'existant et des options ; il ne définit pas l'architecture de notre produit. La programmation réseau en Java est une contrainte confirmée, mais les autres technologies et la topologie cible restent à décider.  
+**Autorité des choix :** [cahier de décisions](../13-pilotage-projet/01-questionnaire-tuteur.md).

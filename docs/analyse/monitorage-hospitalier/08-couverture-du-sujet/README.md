@@ -26,3 +26,8 @@ Cette matrice doit être actualisée au fur et à mesure. Elle sert à éviter l
 
 
 Pour une matrice plus détaillée qui couvre l'ensemble des domaines, normes, recommandations, scénarios et livrables avant conception, consulter le [dossier Normes et couverture intégrale](../09-normes-et-recommandations/README.md).
+## Contexte pour une reprise autonome
+
+**Rôle :** cartographier les attentes de la consigne initiale et vérifier que les domaines nécessaires ont été étudiés.  
+**À lire :** [README du dossier hospitalier](../README.md), puis la matrice ou les questions d'arbitrage.  
+**Limite :** la couverture de la consigne ne vaut pas validation de toutes les fonctionnalités. Le périmètre produit et les priorités sont définis séparément dans [docs/produit.md](../../../produit.md) et le [cahier de décisions](../13-pilotage-projet/01-questionnaire-tuteur.md).

@@ -63,3 +63,10 @@ Les exemples de métriques ou de configurations ne sont pas des résultats. Les 
 ## Référence méthodologique
 
 La structure s'inspire des documents DEV, Docker et Metrics de [OmarBenje/Intern](https://github.com/OmarBenje/Intern/tree/master/docs/consignes). Le contenu, les exigences médicales, les tests et les critères de sortie sont adaptés à notre projet ; les contraintes propres au projet de notes de cours ne sont pas reprises.
+
+## Contexte pour une reprise autonome
+
+**Rôle :** décrire la méthode de réalisation prévue : DEV, Docker, Metrics et CI/CD.  
+**À lire :** le README racine et [la définition du produit](../produit.md), puis la phase concernée.  
+**Statut actuel :** le projet est encore en phase ANALYSE. Ces documents décrivent les étapes futures ; ils ne constituent pas une autorisation de commencer le développement ou de choisir une technologie avant la validation du besoin et des décisions de conception.
+
