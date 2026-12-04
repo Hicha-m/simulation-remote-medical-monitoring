@@ -63,7 +63,7 @@ def validate_load_fixture() -> list[str]:
     path = DATA / "synthetic" / "load_16_monitor_measurements.csv"
     rows = read_csv(path)
     expected_parameters = {
-        "heart-rate", "spo2", "nibp-systolic", "nibp-diastolic", "respiratory-rate"
+        "heart-rate", "spo2", "blood-pressure-systolic", "blood-pressure-diastolic", "respiratory-rate"
     }
 
     require(len(rows) == 4800, f"LOAD-16: expected 4800 rows, got {len(rows)}")
