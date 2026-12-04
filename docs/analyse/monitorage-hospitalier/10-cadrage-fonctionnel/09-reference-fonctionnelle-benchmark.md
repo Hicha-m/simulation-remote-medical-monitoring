@@ -44,9 +44,14 @@ Les fonctions avancées (contrôle distant de moniteurs, intégration DPI, accè
 
 Une vue de 16 patients apparaît dans les documentations GE et Mindray ; Dräger documente également une vue principale pouvant afficher 16 patients en écran partagé. Une étude de réanimation polyvalente au CH de Tourcoing décrit par ailleurs 16 lits et un lit de pré-admission [H137].
 
-**Proposition de scénario de charge initial : 16 patients simultanément surveillés dans un service et visibles sur une centrale.**
+**Proposition de test de charge : 16 flux simultanés visibles sur une centrale**, alignés sur les vues multi-patients documentées.
 
-Ce nombre est un repère de démonstration cohérent avec des exemples documentés, pas une capacité universelle des réanimations françaises, une performance garantie ni une décision clinique. Une seconde centrale avec un petit nombre de patients peut ensuite servir à tester le transfert inter-services et la supervision transversale.
+La maquette physique actuelle du projet ne contient toutefois que **six lits de réanimation** (REA-BED-01 à REA-BED-06). Pour ne pas faire passer une charge de test pour une capacité spatiale déjà modélisée, le jeu de référence sépare deux scénarios :
+
+- **REF-REA-6** : six moniteurs et six patients synthétiques associés aux six lits existants ; test d'intégration fonctionnelle et de cohérence patient/lit/appareil.
+- **LOAD-16** : seize flux virtuels pour tester ingestion et affichage multi-patients ; les slots virtuels n'ont aucun identifiant de lit et ne figurent pas sur la carte de l'établissement.
+
+Le nombre 16 reste un repère de test issu des exemples documentés, pas une capacité universelle des réanimations françaises, une performance garantie ni une décision clinique. Une éventuelle extension de la maquette à 16 lits nécessiterait une décision séparée et une mise à jour explicite de facility-map-v1.json.
 
 ## 3. Données de monitorage issues d'une réanimation réelle
 
@@ -100,6 +105,8 @@ Limites importantes :
 - la disponibilité des courbes ventilatoires dépend de l'intégration et du modèle de ventilateur.
 
 La base est publiée sous licence **CC BY 4.0** et peut être téléchargée publiquement. Son volume total (environ 82 Go) justifie de sélectionner quelques enregistrements documentés pour le premier essai, plutôt que de télécharger ou de traiter tout le corpus.
+
+Le jeu de référence V1 retient comme **candidat de téléchargement** `vitals_00008.vital` : la table de métadonnées publiée indique 1 962,7 secondes (32,7 min), 26 pistes (6 waveform, 20 numériques) et 3,05 MB. Le nombre de pistes ne permet pas de déduire leur nom : leur inventaire réel doit être lu dans le fichier avec la bibliothèque VitalDB avant de choisir un signal. Le jeu ne reconstruit aucun patient, lit ou appareil à partir de cet enregistrement.
 
 ### 3.2 MIMIC-IV Demo — source complémentaire pour les parcours patient
 
@@ -209,4 +216,4 @@ Pour avancer sans demander une validation à chaque détail :
 4. **Départager TUT-17 à TUT-25 par expériences** avec un même scénario représentatif, plutôt que choisir une technologie à l'intuition.
 5. **Garder TUT-26 à TUT-28 explicitement en attente du professeur** ; aucune recherche externe ne peut remplacer ses consignes.
 
-La prochaine étape utile est donc la préparation d'un petit jeu de données de référence (signaux + scénario patient synthétique + mouvements + événements techniques) qui permettra ensuite de comparer les options techniques sur un cas identique.
+Le jeu de données de référence V1 est maintenant versionné dans [data/reference-v1](../../../data/reference-v1/README.md). Il comprend le parcours de mouvements MIMIC MAP-01, deux fixtures de mesures synthétiques distinctes (six lits mappés et seize flux virtuels), les événements techniques, un manifeste de provenance et des scripts de régénération/inspection. L'étape suivante est d'inspecter localement les pistes de `vitals_00008.vital`, puis de fixer le scénario commun utilisé pour les essais techniques.
