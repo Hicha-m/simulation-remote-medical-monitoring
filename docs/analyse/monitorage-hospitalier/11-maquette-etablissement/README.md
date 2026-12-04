@@ -8,7 +8,7 @@
 
 Fixer un environnement spatial et organisationnel assez précis pour relier les admissions et mouvements MIMIC-IV, les services de la simulation, les chambres et lits fictifs, les appareils simulés, les centrales et l'infrastructure informatique.
 
-La maquette est volontairement petite. Elle doit soutenir une démonstration complète et des tests de transfert, pas reproduire la capacité d'un grand CHU.
+La maquette est volontairement petite. Elle doit soutenir une démonstration complète et des tests de transfert, pas reproduire la capacité d'un grand CHU. La réanimation adulte polyvalente contient actuellement six positions de lit (REA-BED-01 à REA-BED-06). Le test de charge à seize flux du [jeu de données de référence](../../../data/reference-v1/README.md) est abstrait : ses seize slots ne sont pas des positions spatiales de la maquette.
 
 ## Décisions de modélisation
 
