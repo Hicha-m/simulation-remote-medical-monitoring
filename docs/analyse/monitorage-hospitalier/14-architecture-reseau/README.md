@@ -12,11 +12,11 @@ Ce dossier décrit les rôles logiques, les nœuds qui les hébergent et les pro
 ## Documents
 
 1. [Modèle de déploiement de référence](01-modele-de-deploiement.md) — rôles logiques, nœuds, profils single/failover/distributed, témoin, ajout/retrait de nœuds et limites connues.
+2. [Point d'entrée et distribution des connexions](02-point-entree-et-distribution-connexions.md) — découverte, disponibilité, distribution, connexions persistantes, contrôles de santé et sécurité du point d'entrée.
 
 ## Sujets à documenter ensuite
 
 - Topologie, segmentation et plan d'adressage.
-- Point d'entrée du cluster et répartition des connexions.
 - Cycle de vie réseau et identité des moniteurs.
 - Résilience, réplication, quorum, fencing et basculement.
 - Sécurité réseau, modèle de menace et tests d'intrusion.
