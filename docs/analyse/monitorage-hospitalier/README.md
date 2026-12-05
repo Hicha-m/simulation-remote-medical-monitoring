@@ -1,7 +1,7 @@
 # Monitorage hospitalier — dossier de référence
 
 **Version :** 0.1  
-**Date de mise à jour :** 25 novembre 2026  
+**Date de mise à jour :** 5 décembre 2026  
 **Périmètre confirmé :** monitorage hospitalier.  
 **Équipe :** Hicham, Omar et Nawfel (3 personnes).  
 **Contrainte technique connue :** programmation réseau en Java ; autres technologies libres.  
@@ -151,6 +151,14 @@ Le développement suivra les trois phases définies dans [docs/consignes](../con
 - [CI/CD](../consignes/CI-CD.md) — intégration, contrôles qualité, construction et livraison continues, transversalement aux trois phases.
 
 La séquence VM intermédiaire présente dans le projet de référence n'est pas retenue comme une phase obligatoire à ce stade. La date de livraison est le 8 janvier 2027 ; le [Gantt](13-pilotage-projet/03-gantt-generique.md) est recalé au 25 novembre et devra être ajusté après saisie des disponibilités des trois membres.
+
+### 15. Architecture réseau et déploiement
+
+- [Index architecture réseau et déploiement](14-architecture-reseau/README.md) — rôles logiques, nœuds, profils de déploiement et sujets réseau à traiter.
+- [Modèle de déploiement de référence](14-architecture-reseau/01-modele-de-deploiement.md) — configurations `single`, `failover` et `distributed`, témoin, point d'entrée, ajout/retrait de nœuds et limites des mécanismes de haute disponibilité.
+- [Point d'entrée et distribution des connexions](14-architecture-reseau/02-point-entree-et-distribution-connexions.md) — découverte, disponibilité et distribution des connexions, connexions persistantes, contrôles de santé et sécurité.
+
+Ce dossier est en cours de construction. Il ne valide pas encore de protocole, de technologie, de topologie IP, de nombre de machines ou de mécanisme de cluster. Le fonctionnement local indépendant d'Internet est un principe de conception à préserver ; les profils et les choix techniques restent à comparer et à valider.
 
 ## Règles de preuve
 
