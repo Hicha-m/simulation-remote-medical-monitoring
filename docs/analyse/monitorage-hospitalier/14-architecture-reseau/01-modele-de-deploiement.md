@@ -67,6 +67,8 @@ Le profil est choisi et validé avant le démarrage d'une instance de l'environn
 | R-VPN | Passerelle distante | Terminer les tunnels VPN et appliquer les règles de routage | Oui, si la disponibilité distante l'exige |
 | R-OBS | Observabilité | Collecter métriques, journaux et états de santé | Oui ou centralisé, selon le périmètre |
 
+**Séparation importante des états :** l'identité technique d'un moniteur, son association active à un patient/lit et sa connexion réseau à un serveur sont trois éléments distincts. Une reconnexion ne doit pas, à elle seule, créer ou modifier une association patient/lit. Une réaffectation doit être versionnée et vérifiable afin qu'une ancienne session ne puisse pas continuer à publier dans le mauvais contexte. Cette responsabilité peut être portée par le traitement et la persistance ; elle n'impose pas un service ou un nœud supplémentaire.
+
 La présence d'un rôle dans ce tableau ne signifie pas qu'il sera développé indépendamment. Les frontières logicielles seront choisies après analyse des besoins et de la complexité acceptable.
 
 ## 4. Inventaire des nœuds
@@ -122,6 +124,8 @@ Ce profil sert de baseline pour mesurer la charge, la latence, les pertes et les
 - Le mécanisme doit empêcher deux nœuds de se déclarer actifs simultanément.
 - Les moniteurs doivent pouvoir retrouver un point d'entrée et se reconnecter après une panne.
 - Les connexions persistantes existantes ne sont pas transférées magiquement : après perte du serveur, les clients détectent la rupture et établissent de nouvelles connexions.
+- La disponibilité du point d'entrée est une dépendance distincte : le serveur applicatif de secours ne suffit pas si les moniteurs ne peuvent pas retrouver une adresse joignable.
+- Le mécanisme de basculement du point d'entrée ne remplace ni l'élection du serveur applicatif actif, ni la réplication des données, ni le fencing. Ces mécanismes doivent être cohérents entre eux.
 
 **Point non résolu :** deux nœuds seuls ne permettent pas toujours de distinguer une panne réelle d'une partition réseau. Un témoin, un quorum, un fencing fiable ou une procédure de basculement manuel peut être nécessaire selon les garanties visées.
 
@@ -142,6 +146,7 @@ Un quorum à trois participants votants peut tolérer la perte d'un participant 
 - Plusieurs nœuds acceptent et traitent des flux simultanément.
 - Le point d'entrée distribue les nouvelles connexions selon une politique définie.
 - La répartition peut être statique (affectation connue) ou dynamique (choix selon une politique de charge ou de disponibilité).
+- Avec des connexions persistantes, la répartition se fait à l'établissement de la connexion ; elle ne répartit pas individuellement chaque mesure et ne déplace pas une session déjà ouverte lorsqu'un backend tombe.
 - L'état partagé doit être conçu : partitionnement, réplication, cohérence, ordre, idempotence et propriété des sessions.
 - Une panne d'un nœud doit avoir un comportement documenté : reconnexion, réaffectation, rejeu éventuel et traitement des doublons.
 
@@ -258,7 +263,7 @@ Un retrait forcé après panne est une procédure distincte du retrait planifié
 | Nombre minimal de nœuds applicatifs | 1 | 2 | 2 |
 | Plusieurs nœuds actifs pour les flux | Non | Non, en fonctionnement nominal | Oui |
 | Répartition des nouvelles connexions | Inutile | Optionnelle selon le mécanisme de reprise | Nécessaire ou affectation explicite |
-| Réplication de l'état | Sauvegarde possible | Nécessaire ou reconstruction démontrée | Nécessaire selon le partage/partitionnement |
+| Protection et partage de l'état | Sauvegarde possible | État de reprise répliqué ou reconstructible | Propriété, partitionnement, partage ou réplication explicitement définis |
 | Témoin | Non | Éventuellement, selon arbitrage et garanties | Selon mécanisme de coordination retenu |
 | Tolérance à la panne d'un nœud applicatif | Non | Objectif du profil, sous conditions | À démontrer ; pas automatique |
 | Complexité opérationnelle | Faible | Moyenne à élevée | Élevée |
@@ -274,16 +279,21 @@ Les nombres indiqués concernent les nœuds applicatifs. Ils ne comptent pas les
 4. Quel mécanisme d'arbitrage et de fencing est réalisable et testable dans le temps du projet ?
 5. Le profil `distributed` répartit-il les moniteurs statiquement ou dynamiquement ?
 6. Comment garantir qu'un moniteur n'a qu'un propriétaire actif et que deux serveurs ne traitent pas la même session de manière contradictoire ?
-7. Quel type de point d'entrée convient aux connexions persistantes ?
-8. Quels rôles peuvent cohabiter sur un même nœud sans créer un domaine de panne commun inacceptable ?
-9. Quels scénarios justifieraient réellement un site externe ou un nœud cloud ?
-10. Quelle configuration est réaliste à livrer et à démontrer avant l'échéance académique ?
+7. Quel type de point d'entrée convient aux connexions persistantes, et comment sa propre panne est-elle traitée ?
+8. Comment définir la propriété d'une session moniteur, sa version d'affectation et le rejet des messages issus d'une ancienne session ?
+9. Quelles garanties de livraison faut-il tester : accusé de réception, retransmission, déduplication, ordre et perte maximale de données ?
+10. Comment les horloges des moniteurs et des serveurs sont-elles synchronisées et comment distinguer heure de mesure et heure de réception ?
+11. Quels rôles peuvent cohabiter sur un même nœud sans créer un domaine de panne commun inacceptable ?
+12. Quels scénarios justifieraient réellement un site externe ou un nœud cloud ?
+13. Quelle configuration est réaliste à livrer et à démontrer avant l'échéance académique ?
 
 ## 12. Sources et références à compléter
 
 Ce document formalise un modèle de travail, pas une affirmation de conformité ou une architecture validée. Les décisions de protocole, de consensus, de réplication et de haute disponibilité devront être accompagnées de sources techniques primaires et d'essais reproductibles.
 
 Sources de départ à examiner lors des documents spécialisés :
+- [RFC 9568 — VRRPv3](https://www.rfc-editor.org/rfc/rfc9568.html) pour le mécanisme de transfert de responsabilité d'une adresse de routeur virtuel ; il ne définit pas la réplication de l'état applicatif.
+- [RFC 9293 — TCP](https://www.rfc-editor.org/rfc/rfc9293.html) pour le modèle de connexion et ses états ; les conséquences pour les connexions persistantes sont détaillées dans le document sur le point d'entrée.
 - Documentation officielle de Keepalived/VRRP pour les adresses virtuelles et la disponibilité du point d'entrée.
 - Documentation des répartiteurs de charge retenus pour les connexions persistantes et les contrôles de santé.
 - Documentation des systèmes de consensus/cluster retenus pour quorum, élection et fencing.
@@ -298,3 +308,4 @@ Aucune de ces technologies n'est choisie par ce document.
 | Version | Date | Évolution |
 |---|---|---|
 | 0.1 | 5 décembre 2026 | Première formalisation du modèle rôles/nœuds/profils et des procédures d'extension. |
+| 0.2 | 5 décembre 2026 | Clarification de la séparation identité/association/session, du rôle du point d'entrée et des questions de livraison et de reprise. |
