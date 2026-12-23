@@ -9,6 +9,7 @@ Ce dossier distingue les connaissances sur le domaine, la définition du produit
 3. **Retrouver les décisions et leur historique :** [Pilotage du projet](analyse/monitorage-hospitalier/13-pilotage-projet/README.md).
 4. **Préparer une recherche ciblée :** [Prompts de recherche](analyse/prompts/README.md). À consulter lorsqu'une nouvelle recherche doit être menée.
 5. **Comprendre la méthode de réalisation prévue :** [Consignes DEV → Docker → Metrics](consignes/README.md).
+6. **Voir où en sont les étapes :** [Réalisation](realisation/README.md). État des lieux et propositions, à valider par l'équipe.
 
 ## Rôle et autorité des documents
 
@@ -19,6 +20,7 @@ Ce dossier distingue les connaissances sur le domaine, la définition du produit
 | [analyse/monitorage-hospitalier/13-pilotage-projet/](analyse/monitorage-hospitalier/13-pilotage-projet/README.md) | État courant des questions, décisions et arbitrages. | Les sources métier, médicales ou réglementaires. |
 | [analyse/prompts/](analyse/prompts/README.md) | Consignes réutilisables pour conduire des recherches ciblées. | Une preuve, une exigence ou une décision. |
 | [consignes/](consignes/README.md) | Méthode des phases de réalisation. | Une autorisation de commencer une phase non ouverte. |
+| [realisation/](realisation/README.md) | État des 14 étapes, exigences proposées et preuves. | Une décision de l'équipe ou un changement de phase. |
 | [historique/](historique/README.md) | Accès ponctuel aux documents historiques conservés. | L'état actuel du produit, du domaine ou des décisions. |
 
 ## Règles de lecture
