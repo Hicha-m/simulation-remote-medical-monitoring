@@ -21,7 +21,13 @@ def read_csv(path: Path) -> list[dict[str, str]]:
     if not path.is_file():
         raise ValidationError(f"Missing file: {path.relative_to(ROOT)}")
     with path.open(encoding="utf-8-sig", newline="") as stream:
-        return list(csv.DictReader(stream))
+        lines = list(csv.reader(stream))
+    require(bool(lines), f"Empty file: {path.relative_to(ROOT)}")
+    header, body = lines[0], lines[1:]
+    for number, line in enumerate(body, start=2):
+        require(len(line) == len(header),
+                f"{path.relative_to(ROOT)}: record {number} has {len(line)} columns, header has {len(header)}")
+    return [dict(zip(header, line)) for line in body]
 
 
 def require(condition: bool, message: str) -> None:
@@ -52,7 +58,7 @@ def validate_six_bed_fixture() -> list[str]:
     require(len(counts) == 6 * 60 * 5, "REF-REA-6: missing device/time/parameter combination")
 
     facility = json.loads(FACILITY_MAP.read_text(encoding="utf-8"))
-    rea = next((u for u in facility["units"] if u["id"] == "UNIT-REA-ADU"), None)
+    rea = next((u for u in facility["careUnits"] if u["id"] == "UNIT-REA-ADU"), None)
     require(rea is not None, "Facility map has no UNIT-REA-ADU")
     require(set(rea["bedPositionIds"]) == expected_beds, "Fixture beds do not match the facility map")
 
@@ -90,6 +96,9 @@ def validate_technical_events() -> list[str]:
     ]
     require([r["event_type"] for r in rows] == expected, "TECH-01: event sequence mismatch")
     require(len({r["event_id"] for r in rows}) == 5, "TECH-01: event ids must be unique")
+    known_devices = {r["device_id"] for r in read_csv(DATA / "synthetic" / "rea_6beds_measurements.csv")}
+    require({r["scope_id"] for r in rows if r["scope"] == "device"} <= known_devices,
+            "TECH-01: event refers to a device absent from REF-REA-6")
     require({r["provenance"] for r in rows} == {"synthetic_scenario"}, "TECH-01: provenance mismatch")
     require({r["clinical_interpretation"] for r in rows} == {"none"}, "TECH-01: events must remain technical only")
     return ["TECH-01: 5 ordered, synthetic technical events; no clinical interpretation."]
@@ -112,6 +121,7 @@ def validate_mimic_movements() -> list[str]:
     require(rows[1]["mapping_status"] == "functional-adaptation", "MAP-01: TSICU mapping caveat lost")
     discharge = rows[-1]
     require(discharge["eventtype"] == "discharge", "MAP-01: final movement is not discharge")
+    require(discharge["mapping_status"] == "no_bed_on_discharge", "MAP-01: discharge mapping status mismatch")
     require(not discharge["target_unit_id"] and not discharge["target_room_id"] and not discharge["target_bed_id"],
             "MAP-01: discharge must not create a target bed")
     return ["MAP-01: 4 MIMIC transfer IDs retained; synthetic target mapping separate; discharge has no target bed."]
