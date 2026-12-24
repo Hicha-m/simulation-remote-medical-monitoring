@@ -118,8 +118,9 @@ Cette source ne fournit ni signal physiologique continu natif, ni identifiant de
 | DATA-05 | Horodatage | Le temps est relatif en secondes ; aucun horodatage clinique absolu n'est fabriqué. |
 | DATA-06 | Parcours MIMIC | Quatre transfer_id source conservés, ordre temporel et mapping cible séparé. |
 | DATA-07 | Sortie | Le mouvement de sortie ne possède ni unité, ni chambre, ni lit cible. |
-| DATA-08 | Événements techniques | Cinq événements connus, explicitement synthétiques et non cliniques. |
+| DATA-08 | Événements techniques | Cinq événements connus, explicitement synthétiques et non cliniques ; le moniteur cité existe dans `REF-REA-6`. |
 | DATA-09 | Pistes Barcelona | Les pistes sont lues depuis le vrai fichier .vital ; aucune piste n'est supposée présente avant inspection. |
+| DATA-10 | Colonnes des CSV | Chaque ligne a autant de colonnes que l'en-tête. |
 
 ## Licences et citation
 

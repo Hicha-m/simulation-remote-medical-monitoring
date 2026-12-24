@@ -82,9 +82,9 @@ def events_csv() -> str:
         "event_type", "provenance", "clinical_interpretation",
     ])
     writer.writerows([
-        ["TECH-01", "TECH-001", 0, "device", "SYN-REA-MON-03", "connected", "synthetic_scenario", "none"],
-        ["TECH-01", "TECH-002", 10, "device", "SYN-REA-MON-03", "device_connection_lost", "synthetic_scenario", "none"],
-        ["TECH-01", "TECH-003", 20, "device", "SYN-REA-MON-03", "device_connection_restored", "synthetic_scenario", "none"],
+        ["TECH-01", "TECH-001", 0, "device", "SYN-REA-MON-003", "connected", "synthetic_scenario", "none"],
+        ["TECH-01", "TECH-002", 10, "device", "SYN-REA-MON-003", "device_connection_lost", "synthetic_scenario", "none"],
+        ["TECH-01", "TECH-003", 20, "device", "SYN-REA-MON-003", "device_connection_restored", "synthetic_scenario", "none"],
         ["TECH-01", "TECH-004", 25, "central", "CENTRAL-REA-01", "central_link_lost", "synthetic_scenario", "none"],
         ["TECH-01", "TECH-005", 35, "central", "CENTRAL-REA-01", "central_link_restored", "synthetic_scenario", "none"],
     ])
