@@ -6,7 +6,7 @@ Projet académique de conception d'un système logiciel de monitorage hospitalie
 
 - **Phase actuelle :** réalisation. L'application est développée depuis le 18 décembre 2026 dans un autre dépôt, [medical-monitoring](https://github.com/Hicha-m/medical-monitoring). Ce dépôt garde l'analyse, les décisions et les consignes. Où en est chaque étape : [Réalisation](docs/realisation/README.md).
 - **Équipe :** Hicham, Omar et Nawfel.
-- **Échéance de livraison :** 8 janvier 2027.
+- **Échéance de livraison :** 7 janvier 2027.
 - **Contrainte confirmée :** la programmation réseau doit être réalisée en Java ; les autres technologies sont libres.
 
 Le périmètre porte sur le monitorage hospitalier. La réanimation adulte polyvalente est le premier service retenu. La cible fonctionnelle envisagée comprend des centrales locales et une supervision transversale ; la version en cours ne couvre qu'un seul service et une seule centrale. Plusieurs choix fonctionnels restent à arbitrer. Les décisions provisoires sont révisables.

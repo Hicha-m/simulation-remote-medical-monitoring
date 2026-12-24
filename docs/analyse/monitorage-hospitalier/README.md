@@ -7,7 +7,7 @@
 **Contrainte technique connue :** programmation réseau en Java ; autres technologies libres.  
 **Statut :** référence sur le domaine et cadrage ; l'application est en cours de réalisation dans [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) ([avancement](../../realisation/README.md)). Le service initial, la cible multi-services et une première priorisation des fonctionnalités sont désormais décidés provisoirement. Les choix techniques détaillés et le niveau de réalisation des fonctionnalités souhaitées restent à arbitrer.
 
-**Nature confirmée :** système de monitorage hospitalier reliant des moniteurs de chevet à une ou plusieurs centrales de surveillance. **Échéance de livraison : 8 janvier 2027.** Il s'agit du projet logiciel complet, et non d'une simple preuve de concept.
+**Nature confirmée :** système de monitorage hospitalier reliant des moniteurs de chevet à une ou plusieurs centrales de surveillance. **Échéance de livraison : 7 janvier 2027.** Il s'agit du projet logiciel complet, et non d'une simple preuve de concept.
 
 ## Objectif
 
@@ -133,11 +133,11 @@ Le registre note aussi le projet de loi français de transposition NIS2, adopté
 - [Informations médicales associées au patient](12-domaines-medicaux-approfondis/05-contexte-medical-patient.md) — patient, séjour, affectation, identité et minimisation.
 - [Pratiques françaises](12-domaines-medicaux-approfondis/06-pratiques-francaises-etablissement.md) — organisation hospitalière, identitovigilance, interopérabilité et limites réglementaires.
 
-### 13. Piloter le projet à trois jusqu'au 8 janvier 2027
+### 13. Piloter le projet à trois jusqu'au 7 janvier 2027
 
 - [Cahier de décisions et questions de cadrage](13-pilotage-projet/01-questionnaire-tuteur.md) — questions à trancher par l'équipe ; programmation réseau en Java, autres choix libres.
 - [Questionnaire d'organisation de l'équipe de trois](13-pilotage-projet/02-questionnaire-equipe.md) — disponibilités, compétences, responsabilités, Git, intégration et décisions.
-- [Gantt](13-pilotage-projet/03-gantt-generique.md) — planning recalé du 25 novembre 2026 au 8 janvier 2027 pour trois personnes.
+- [Gantt](13-pilotage-projet/03-gantt-generique.md) — planning recalé du 25 novembre 2026 au 7 janvier 2027 pour trois personnes.
 - [Stratégies et arbitrages critiques](13-pilotage-projet/04-strategies-et-arbitrages-critiques.md) — options d'architecture, scénarios de panne et mesures comparatives.
 - [Préparation du rapport et de la soutenance](13-pilotage-projet/05-rapport-et-soutenance.md) — rapport progressif, preuves, démonstration, oral et modalités à confirmer.
 
@@ -150,7 +150,7 @@ Le développement suit les trois phases définies dans [docs/consignes](../../co
 - [Metrics](../../consignes/Metrics.md) — instrumentation, plan de test, étalonnage, campagnes et analyse.
 - [CI/CD](../../consignes/CI-CD.md) — intégration, contrôles qualité, construction et livraison continues, transversalement aux trois phases.
 
-La séquence VM intermédiaire présente dans le projet de référence n'est pas retenue comme une phase obligatoire à ce stade. La date de livraison est le 8 janvier 2027 ; le [Gantt](13-pilotage-projet/03-gantt-generique.md) est recalé au 25 novembre et devra être ajusté après saisie des disponibilités des trois membres.
+La séquence VM intermédiaire présente dans le projet de référence n'est pas retenue comme une phase obligatoire à ce stade. La date de livraison est le 7 janvier 2027 ; le [Gantt](13-pilotage-projet/03-gantt-generique.md) est recalé au 25 novembre et devra être ajusté après saisie des disponibilités des trois membres.
 
 ## Règles de preuve
 

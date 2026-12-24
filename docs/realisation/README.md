@@ -34,7 +34,7 @@
 ## Décisions attendues de l'équipe
 
 1. Confirmer à trois que medical-monitoring est l'application du projet. La ligne de phase est à jour depuis le 24 décembre 2026.
-2. Construire ou non un second service et la supervision transversale avant le 8 janvier 2027. C'est ce qui bloque F-11, F-16 et F-19. Hicham a choisi le 23 décembre de rester sur un seul service pour l'instant.
+2. Construire ou non un second service et la supervision transversale avant le 7 janvier 2027. C'est ce qui bloque F-11, F-16 et F-19. Hicham a choisi le 23 décembre de rester sur un seul service pour l'instant.
 3. Service de référence : TUT-01 retient la réanimation adulte, l'application simule une unité de soins continus (USC).
 4. Origine et validation des seuils (TUT-11).
 5. Deux patients sur un lit : refuser la nouvelle admission (critère de F-02) ou clore l'ancien séjour (comportement au 23 décembre). Hicham a choisi le 24 décembre de refuser ; le changement est en cours dans l'application.

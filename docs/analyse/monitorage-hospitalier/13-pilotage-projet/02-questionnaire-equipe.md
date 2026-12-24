@@ -2,7 +2,7 @@
 
 **Version :** 1.1 — **Date :** 25 novembre 2026  
 **Équipe :** Hicham, Omar et Nawfel.  
-**Échéance commune :** 8 janvier 2027.
+**Échéance commune :** 7 janvier 2027.
 
 Ce document est à remplir par Hicham, Omar et Nawfel. Il sert à rendre visibles les disponibilités, compétences et responsabilités. Les rôles ne sont pas préattribués : l'équipe les choisit elle-même. Il y a quatre chantiers fonctionnels pour trois personnes ; un membre peut donc être responsable de plusieurs chantiers, avec une relecture croisée.
 
@@ -22,7 +22,7 @@ Les trois membres identifiés sont Hicham, Omar et Nawfel. Les réponses de disp
 | Disponibilités le week-end | | | |
 | Indisponibilités / examens / vacances | | | |
 | Disponibilité du 21 décembre au 4 janvier | | | |
-| Présence possible le 7-8 janvier | | | |
+| Présence possible le 6-7 janvier | | | |
 | Préférence : backend / UI / réseau Java / données / tests / documentation | | | |
 
 **Question à poser à chacun :** « Combien d'heures réalistes peux-tu consacrer au projet chaque semaine, en tenant compte des cours, examens, fêtes et autres engagements ? »
@@ -179,7 +179,7 @@ Une tâche n'est considérée terminée que lorsque les éléments retenus sont 
 
 | Décision | Valeur retenue |
 |---|---|
-| Objectif commun au 8 janvier | |
+| Objectif commun au 7 janvier | |
 | Périmètre minimal garanti | |
 | Responsable intégration | |
 | Responsables des quatre chantiers | |

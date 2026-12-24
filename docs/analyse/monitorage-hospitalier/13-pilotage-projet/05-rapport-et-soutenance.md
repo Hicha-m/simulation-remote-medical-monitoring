@@ -2,7 +2,7 @@
 
 **Version :** 1.0 — **Date :** 25 novembre 2026  
 **Équipe :** Hicham, Omar et Nawfel.  
-**Échéance projet actuellement connue :** 8 janvier 2027.  
+**Échéance projet actuellement connue :** 7 janvier 2027.  
 **Statut :** plan de préparation prévisionnel ; modalités officielles de rendu et de soutenance non communiquées.
 
 ## 1. Objectif et hypothèses de préparation
@@ -17,7 +17,7 @@ Même si les modalités ne sont pas encore connues, l'équipe doit se préparer 
 
 Ces éléments constituent une préparation interne. Ils ne préjugent pas des livrables effectivement exigés, du format, du nombre de pages, de la durée de l'oral ou de la date de soutenance. Il faudra remplacer ces hypothèses par les consignes officielles dès qu'elles seront disponibles.
 
-**Point de calendrier :** le 8 janvier 2027 est l'échéance projet connue. La date de soutenance peut être différente et reste inconnue. Le rapport et un support oral de base doivent être prêts à cette échéance dans notre planning prévisionnel ; si l'oral a lieu plus tard, le calendrier de répétition sera recalé sur la date réelle.
+**Point de calendrier :** le 7 janvier 2027 est l'échéance projet connue. La date de soutenance peut être différente et reste inconnue. Le rapport et un support oral de base doivent être prêts à cette échéance dans notre planning prévisionnel ; si l'oral a lieu plus tard, le calendrier de répétition sera recalé sur la date réelle.
 
 ## 2. Modalités à confirmer
 
@@ -168,12 +168,12 @@ Répondre avec des preuves et des limites explicites. Ne pas annoncer une perfor
 | 8–20 décembre | Alimenter conception détaillée, réalisation, réseau Java, données et tests | Rapport intermédiaire cohérent avec la version DEV |
 | 21–28 décembre | Ajouter conteneurisation, déploiement et procédure d'installation | Chapitre Docker documenté |
 | 29 décembre–4 janvier | Ajouter les protocoles de mesure, résultats Metrics et analyses | Chapitre validation et résultats |
-| 5–6 janvier | Finaliser le rapport, vérifier sources, figures, annexes et cohérence | Version candidate complète du rapport |
-| 4–6 janvier | Construire le support oral et préparer le fil de démonstration | Slides et conducteur ajustables |
-| 7 janvier | Répéter l'oral et la démonstration de bout en bout ; préparer les réponses | Répétition complète et liste des corrections |
-| 8 janvier | Vérifier et remettre le paquet de livraison selon les consignes disponibles | Rapport et supports prêts ; application et preuves archivées |
+| 4–5 janvier | Finaliser le rapport, vérifier sources, figures, annexes et cohérence | Version candidate complète du rapport |
+| 4–5 janvier | Construire le support oral et préparer le fil de démonstration | Slides et conducteur ajustables |
+| 6 janvier | Répéter l'oral et la démonstration de bout en bout ; préparer les réponses | Répétition complète et liste des corrections |
+| 7 janvier | Vérifier et remettre le paquet de livraison selon les consignes disponibles | Rapport et supports prêts ; application et preuves archivées |
 
-Si la soutenance est programmée après le 8 janvier, réutiliser le rapport et le support gelés comme base, puis prévoir une répétition finale proche de la date officielle.
+Si la soutenance est programmée après le 7 janvier, réutiliser le rapport et le support gelés comme base, puis prévoir une répétition finale proche de la date officielle.
 
 ## 9. Répartition de la préparation
 

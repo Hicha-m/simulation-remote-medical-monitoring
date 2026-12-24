@@ -57,7 +57,7 @@ Ce choix définit le premier périmètre clinique, pas une limite à long terme.
 ### TUT-02 — Nombre de services à couvrir
 
 **Question à trancher par l'équipe :**  
-« Le système doit-il gérer un seul service, plusieurs services partageant une centrale, ou plusieurs services ayant chacun leur propre centrale ? Parmi les services ci-dessus, lesquels doivent réellement être fonctionnels dans la version livrée le 8 janvier 2027 ? »
+« Le système doit-il gérer un seul service, plusieurs services partageant une centrale, ou plusieurs services ayant chacun leur propre centrale ? Parmi les services ci-dessus, lesquels doivent réellement être fonctionnels dans la version livrée le 7 janvier 2027 ? »
 
 **Choix :**
 - [ ] Un seul service, avec une seule centrale
@@ -486,7 +486,7 @@ La programmation réseau doit être réalisée en Java, mais le protocole applic
 
 Réponse : ....................................................................
 
-### TUT-26 — Livrables du 8 janvier 2027 et soutenance
+### TUT-26 — Livrables du 7 janvier 2027 et soutenance
 
 « Quels éléments exacts seront évalués et dans quel format ? Une soutenance est-elle prévue à une date distincte de la livraison ? Quelles sont sa durée, ses règles de participation et les modalités du rapport ? »
 

@@ -1,7 +1,7 @@
 # Méthodologie de réalisation — DEV → Docker → Metrics
 
 **Projet :** système de monitorage hospitalier  
-**Échéance :** 8 janvier 2027  
+**Échéance :** 7 janvier 2027  
 **Équipe :** Hicham, Omar et Nawfel (3 personnes)  
 **Contrainte technique confirmée :** programmation réseau en Java ; autres technologies libres.  
 **Statut :** méthode de travail adaptée à une équipe de trois.

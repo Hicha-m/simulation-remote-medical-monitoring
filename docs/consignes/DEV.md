@@ -2,7 +2,7 @@
 
 **Périmètre :** étapes 1 à 6.  
 **Objectif :** livrer une application fonctionnelle en environnement local avant sa conteneurisation.  
-**Échéance générale du projet :** 8 janvier 2027.
+**Échéance générale du projet :** 7 janvier 2027.
 
 ## Mode de lecture
 
