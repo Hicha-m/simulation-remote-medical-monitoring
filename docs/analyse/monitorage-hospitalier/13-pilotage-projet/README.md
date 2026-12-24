@@ -1,7 +1,7 @@
 # Pilotage du projet — cadrage, organisation, planning et arbitrages
 
 **Version :** 1.4 — **Date :** 25 novembre 2026  
-**Échéance de livraison :** vendredi 8 janvier 2027.  
+**Échéance de livraison :** jeudi 7 janvier 2027.  
 **Équipe :** Hicham, Omar et Nawfel (3 personnes).  
 **Contrainte technique connue :** programmation réseau en Java ; autres choix libres.  
 **État :** projet logiciel en cours de réalisation ([avancement](../../../realisation/README.md)) ; ce dossier reste un support de décisions de l'équipe.
@@ -14,7 +14,7 @@ Rendre les décisions explicites et faciles à faire évoluer. Le cahier de déc
 
 1. [Cahier de décisions et questions de cadrage](01-questionnaire-tuteur.md) — périmètre clinique, fonctionnalités, données, architecture, choix technologiques et points à faire valider.
 2. [Questionnaire d'organisation de l'équipe de trois](02-questionnaire-equipe.md) — compétences, disponibilité, responsabilités, méthode Git, décisions, réunions et règles d'intégration.
-3. [Planning Gantt générique](03-gantt-generique.md) — séquence DEV → Docker → Metrics et échéance du 8 janvier 2027.
+3. [Planning Gantt générique](03-gantt-generique.md) — séquence DEV → Docker → Metrics et échéance du 7 janvier 2027.
 4. [Stratégies et arbitrages critiques](04-strategies-et-arbitrages-critiques.md) — orientations possibles, situations critiques, expérimentations, métriques et journal de décision.
 5. [Préparation du rapport et de la soutenance](05-rapport-et-soutenance.md) — plan du rapport, preuves à conserver, fil oral, démonstration et modalités à confirmer.
 
@@ -38,9 +38,9 @@ La référence Intern inclut une phase VM intermédiaire ; elle n'est pas obliga
 - Définir les métriques et les critères de réussite avant de regarder les résultats.
 - Conserver les résultats bruts des essais : charge, latence, pertes, volume, erreurs, temps d'intégration et limites observées.
 - Le planning est une maquette macro, pas un engagement de charge déjà validé.
-- Le rapport doit être alimenté pendant DEV, Docker et Metrics ; la période du 5 au 8 janvier est réservée à la finalisation et aux répétitions, pas au démarrage de la rédaction.
+- Le rapport doit être alimenté pendant DEV, Docker et Metrics ; la période du 5 au 7 janvier est réservée à la finalisation et aux répétitions, pas au démarrage de la rédaction.
 - La date et les modalités exactes de soutenance restent inconnues ; elles seront ajoutées dès confirmation.
-- L'échéance du 8 janvier 2027 est une contrainte ferme à confirmer avec le tuteur (heure, format et contenu du rendu).
+- L'échéance du 7 janvier 2027 est une contrainte ferme à confirmer avec le tuteur (heure, format et contenu du rendu).
 
 ## Statut des décisions
 
@@ -54,7 +54,7 @@ La référence Intern inclut une phase VM intermédiaire ; elle n'est pas obliga
 | DIR-06 | Architecture réseau et déploiement | Exigence fonctionnelle décidée : centrales locales par service et supervision transversale réelle ; topologie technique, hébergement et mécanismes réseau encore ouverts. Réalisé : une seule centrale, sans supervision transversale. |
 | DIR-07 | Livrables et barème | À préciser par l'équipe et à faire valider si nécessaire. |
 | DIR-08 | Répartition de l'équipe | À décider par Hicham, Omar et Nawfel. |
-| DIR-09 | Séquence DEV → Docker → Metrics | Séquence retenue ; planning recalé au 25 novembre avec échéance au 8 janvier. |
+| DIR-09 | Séquence DEV → Docker → Metrics | Séquence retenue ; planning recalé au 25 novembre avec échéance au 7 janvier. |
 | DIR-10 | CI/CD | À mettre en place dès DEV, puis enrichir avec Docker et Metrics. |
 ## Contexte pour une reprise autonome
 
