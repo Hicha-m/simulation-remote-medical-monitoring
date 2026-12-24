@@ -66,7 +66,7 @@ La structure s'inspire des documents DEV, Docker et Metrics de [OmarBenje/Intern
 
 ## Contexte pour une reprise autonome
 
-**Rôle :** décrire la méthode de réalisation prévue : DEV, Docker, Metrics et CI/CD.  
+**Rôle :** décrire la méthode de réalisation : DEV, Docker, Metrics et CI/CD.  
 **À lire :** le README racine et [la définition du produit](../produit.md), puis la phase concernée.  
-**Statut actuel :** le projet est encore en phase ANALYSE. Ces documents décrivent les étapes futures ; ils ne constituent pas une autorisation de commencer le développement ou de choisir une technologie avant la validation du besoin et des décisions de conception.
+**Statut actuel :** le projet est en phase de réalisation. Ces documents décrivent la méthode ; l'état de chaque étape, avec sa preuve, est dans [Réalisation](../realisation/README.md).
 

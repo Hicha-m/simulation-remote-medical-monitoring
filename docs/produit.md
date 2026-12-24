@@ -1,7 +1,7 @@
 # Définition du produit
 
-**Statut :** document de synthèse en construction — phase ANALYSE.  
-**Mis à jour :** 4 décembre 2026.
+**Statut :** document de synthèse en construction — phase de réalisation.  
+**Mis à jour :** 24 décembre 2026 (phase et section 7 ; le reste date du 4 décembre).
 
 Ce document doit permettre à l'équipe, au tuteur et à un agent qui reprend le dépôt de comprendre rapidement le produit que nous cherchons à définir. Il ne remplace ni les recherches métier, ni le cahier de décisions, ni les sources.
 
@@ -64,9 +64,9 @@ Les détails et justifications sont conservés dans le [dossier métier et médi
 
 ## 7. Architecture et décisions majeures
 
-**Architecture technique non décidée à ce stade.**
+**Architecture réalisée, à confirmer par l'équipe.** L'application [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) est un seul programme Java : moniteurs simulés en sockets TLS, centrale web, base PostgreSQL. Ses choix sont justifiés dans ses [décisions d'architecture](https://github.com/Hicha-m/medical-monitoring/blob/main/docs/adr/README.md). Elle couvre un seul service, sans supervision transversale.
 
-La cible fonctionnelle fait apparaître des moniteurs simulés, des centrales locales et une supervision transversale. La répartition en processus, services, serveurs, protocoles, bases de données et interfaces reste à concevoir à partir des besoins et contraintes.
+La cible fonctionnelle fait apparaître des moniteurs simulés, des centrales locales et une supervision transversale. Pour plusieurs services, la répartition en processus, serveurs et protocoles reste à concevoir à partir des besoins et contraintes.
 
 Les décisions structurantes doivent être consignées dans le [cahier de décisions](analyse/monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md) et leur évolution dans le [journal d'arbitrages](analyse/monitorage-hospitalier/13-pilotage-projet/04-strategies-et-arbitrages-critiques.md). Ce document en présente une synthèse ; il ne crée pas de décisions supplémentaires.
 
