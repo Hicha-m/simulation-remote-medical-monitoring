@@ -2,14 +2,14 @@
 
 **Statut : proposition, à valider par Hicham, Omar et Nawfel.** Version 0.1, 23 décembre 2026.
 
-Les fonctionnalités et leurs critères viennent du [cahier de décisions](../analyse/monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md). L'état est celui de [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) le 23 décembre 2026. Les noms de tests renvoient à ce dépôt ; « parcours » est `e2e/parcours.js`, joué dans un vrai navigateur.
+Les fonctionnalités et leurs critères viennent du [cahier de décisions](../analyse/monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md). L'état est celui de [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) le 23 décembre 2026, et le 24 décembre pour F-02 et F-04 ([PR 33](https://github.com/Hicha-m/medical-monitoring/pull/33)). Les noms de tests renvoient à ce dépôt ; « parcours » est `e2e/parcours.js`, joué dans un vrai navigateur.
 
 | Id | Priorité | Cas | État | Preuve | Ce qui manque |
 |---|---|---|---|---|---|
 | F-01 Séjour | obligatoire | CU-01, CU-08 | fait | `RegistreSejoursTest`, `ContratSejours` | création par message du SIH simulé, pas par un écran |
-| F-02 Affectation au lit | obligatoire | CU-01 | partiel | `RegistreSejoursTest.unNouveauPatientDansUnLitOccupeClotLAncienSejour` | le critère demande d'**empêcher** deux patients sur un lit ; l'application clôt l'ancien séjour |
+| F-02 Affectation au lit | obligatoire | CU-01 | fait | `RegistreSejoursTest.unDeuxiemePatientEstRefuseSurUnLitOccupe`, parcours 14 ter | affectation par message du SIH simulé, pas par un écran |
 | F-03 Moniteur et patient | obligatoire | CU-02 | fait | DEV-02, DEV-06 | pas d'objet « session » distinct du séjour |
-| F-04 État des moniteurs | obligatoire | CU-05 | partiel | DEV-04, `RolesTest.revocationDepuisLaPage` | pas de liste disponible, associé, connecté, déconnecté, en panne |
+| F-04 État des moniteurs | obligatoire | CU-05 | fait | `MoniteursTest`, DEV-04, parcours 14 ter | |
 | F-05 Réception réseau | obligatoire | CU-03 | fait | DEV-01, `TlsMutuelTest` | |
 | F-06 Valeurs en direct | obligatoire | CU-03 | fait | parcours 3 et 10 | |
 | F-07 Courbes physiologiques | souhaitée | CU-03 | absent | | tendances seulement, pas d'ECG ni de PPG |
@@ -29,4 +29,4 @@ Les fonctionnalités et leurs critères viennent du [cahier de décisions](../an
 | F-21 Export | souhaitée | CU-09 | partiel | `ServiceInteropTest`, parcours 10 | FHIR et HL7 v2 ; ni CSV ni PDF |
 | F-22 Profils | souhaitée | CU-07 | partiel | `RolesTest`, parcours 11 bis et 11 ter | profils de seuils, pas de profils d'appareils |
 
-**Bilan des 15 obligatoires : 10 faites, 5 partielles (F-02, F-04, F-11, F-16, F-19).** F-11, F-16 et F-19 ont la même cause : une seule centrale existe.
+**Bilan des 15 obligatoires : 12 faites, 3 partielles (F-11, F-16, F-19).** Elles ont la même cause : une seule centrale existe.
