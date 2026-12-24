@@ -28,7 +28,7 @@ Identifier les normes techniques, textes réglementaires, référentiels frança
 
 ## Décision de périmètre actuelle
 
-L'utilisateur a confirmé le monitorage hospitalier. Le projet reste en phase d'analyse. Aucune technologie, norme de conformité ou architecture n'est choisie.
+L'utilisateur a confirmé le monitorage hospitalier. Le projet est en phase de réalisation : les technologies et l'architecture de l'application sont décrites dans [medical-monitoring](https://github.com/Hicha-m/medical-monitoring). Aucune norme de conformité n'est choisie.
 
 Le projet vise un système logiciel de monitorage hospitalier à destination de simulation et de développement académique ; son éventuelle finalité d'utilisation clinique n'est pas établie. Il ne doit pas être raccordé à un patient, à un dispositif médical réel ou à un SIH en production sans autorisation, analyse de risques, validation clinique et clarification réglementaire. La qualification éventuelle au titre du MDR dépend de la finalité prévue et des fonctions effectivement développées.
 ## Contexte pour une reprise autonome

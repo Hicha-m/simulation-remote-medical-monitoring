@@ -5,7 +5,7 @@
 **Périmètre confirmé :** monitorage hospitalier.  
 **Équipe :** Hicham, Omar et Nawfel (3 personnes).  
 **Contrainte technique connue :** programmation réseau en Java ; autres technologies libres.  
-**Statut :** analyse et cadrage ; le service initial, la cible multi-services et une première priorisation des fonctionnalités sont désormais décidés provisoirement. Les choix techniques détaillés et le niveau de réalisation des fonctionnalités souhaitées restent à arbitrer.
+**Statut :** référence sur le domaine et cadrage ; l'application est en cours de réalisation dans [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) ([avancement](../../realisation/README.md)). Le service initial, la cible multi-services et une première priorisation des fonctionnalités sont désormais décidés provisoirement. Les choix techniques détaillés et le niveau de réalisation des fonctionnalités souhaitées restent à arbitrer.
 
 **Nature confirmée :** système de monitorage hospitalier reliant des moniteurs de chevet à une ou plusieurs centrales de surveillance. **Échéance de livraison : 8 janvier 2027.** Il s'agit du projet logiciel complet, et non d'une simple preuve de concept.
 
@@ -143,12 +143,12 @@ Le registre note aussi le projet de loi français de transposition NIS2, adopté
 
 ### 14. Méthode de réalisation et livraison
 
-Le développement suivra les trois phases définies dans [docs/consignes](../consignes/README.md) :
+Le développement suit les trois phases définies dans [docs/consignes](../../consignes/README.md) :
 
-- [DEV](../consignes/DEV.md) — analyse, prototype d'interface, données, ingestion, backend, centrale et recette locale.
-- [Docker](../consignes/Docker.md) — construction des images, réseaux, volumes, Compose, santé et installation reproductible.
-- [Metrics](../consignes/Metrics.md) — instrumentation, plan de test, étalonnage, campagnes et analyse.
-- [CI/CD](../consignes/CI-CD.md) — intégration, contrôles qualité, construction et livraison continues, transversalement aux trois phases.
+- [DEV](../../consignes/DEV.md) — analyse, prototype d'interface, données, ingestion, backend, centrale et recette locale.
+- [Docker](../../consignes/Docker.md) — construction des images, réseaux, volumes, Compose, santé et installation reproductible.
+- [Metrics](../../consignes/Metrics.md) — instrumentation, plan de test, étalonnage, campagnes et analyse.
+- [CI/CD](../../consignes/CI-CD.md) — intégration, contrôles qualité, construction et livraison continues, transversalement aux trois phases.
 
 La séquence VM intermédiaire présente dans le projet de référence n'est pas retenue comme une phase obligatoire à ce stade. La date de livraison est le 8 janvier 2027 ; le [Gantt](13-pilotage-projet/03-gantt-generique.md) est recalé au 25 novembre et devra être ajusté après saisie des disponibilités des trois membres.
 

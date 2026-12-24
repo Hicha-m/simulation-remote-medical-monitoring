@@ -1,6 +1,6 @@
 # Analyse du monitorage hospitalier
 
-**Statut :** dossier de travail courant pour les recherches et clarifications liées au monitorage hospitalier. La phase actuelle du projet reste l'analyse.
+**Statut :** dossier de travail courant pour les recherches et clarifications liées au monitorage hospitalier. Le projet est passé en réalisation ; ce dossier reste la référence sur le domaine.
 
 ## Parcours courant
 

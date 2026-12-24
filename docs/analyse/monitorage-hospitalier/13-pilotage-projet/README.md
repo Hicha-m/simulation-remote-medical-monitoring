@@ -4,7 +4,7 @@
 **Échéance de livraison :** vendredi 8 janvier 2027.  
 **Équipe :** Hicham, Omar et Nawfel (3 personnes).  
 **Contrainte technique connue :** programmation réseau en Java ; autres choix libres.  
-**État :** projet logiciel complet en cours de conception ; ce dossier reste un support de décisions de l'équipe.
+**État :** projet logiciel en cours de réalisation ([avancement](../../../realisation/README.md)) ; ce dossier reste un support de décisions de l'équipe.
 
 ## Objectif
 
@@ -50,8 +50,8 @@ La référence Intern inclut une phase VM intermédiaire ; elle n'est pas obliga
 | DIR-02 | Services cliniques exacts | Première décision prise : réanimation adulte polyvalente comme service initial ; USC, cardiologie/télémétrie, urgences/SAUV et SSPI comme extensions possibles. |
 | DIR-03 | Fonctionnalités fonctionnelles attendues | Décidé provisoirement : F-01 à F-06, F-08 à F-12 et F-16 à F-19 obligatoires ; F-07, F-13, F-14 et F-20 à F-22 souhaitées ; F-15 hors périmètre. Critères détaillés dans le cahier de décisions. Le top 3, le dimensionnement et la faisabilité restent à préciser. |
 | DIR-04 | Niveau de réalisme médical et signaux | Ouvert : paramètres, courbes et données sources à sélectionner. |
-| DIR-05 | Technologies | Partiellement confirmé : programmation réseau en Java ; technologies des autres composants libres. |
-| DIR-06 | Architecture réseau et déploiement | Exigence fonctionnelle décidée : centrales locales par service et supervision transversale réelle ; topologie technique, hébergement et mécanismes réseau encore ouverts. |
+| DIR-05 | Technologies | Partiellement confirmé : programmation réseau en Java ; technologies des autres composants libres. Réalisé : tout en Java, page web en HTML et JavaScript. |
+| DIR-06 | Architecture réseau et déploiement | Exigence fonctionnelle décidée : centrales locales par service et supervision transversale réelle ; topologie technique, hébergement et mécanismes réseau encore ouverts. Réalisé : une seule centrale, sans supervision transversale. |
 | DIR-07 | Livrables et barème | À préciser par l'équipe et à faire valider si nécessaire. |
 | DIR-08 | Répartition de l'équipe | À décider par Hicham, Omar et Nawfel. |
 | DIR-09 | Séquence DEV → Docker → Metrics | Séquence retenue ; planning recalé au 25 novembre avec échéance au 8 janvier. |

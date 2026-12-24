@@ -19,7 +19,7 @@ Ce dossier distingue les connaissances sur le domaine, la définition du produit
 | [analyse/monitorage-hospitalier/](analyse/monitorage-hospitalier/README.md) | Référence courante de connaissance du domaine et des systèmes hospitaliers. | La définition du produit ou les décisions de l'équipe. |
 | [analyse/monitorage-hospitalier/13-pilotage-projet/](analyse/monitorage-hospitalier/13-pilotage-projet/README.md) | État courant des questions, décisions et arbitrages. | Les sources métier, médicales ou réglementaires. |
 | [analyse/prompts/](analyse/prompts/README.md) | Consignes réutilisables pour conduire des recherches ciblées. | Une preuve, une exigence ou une décision. |
-| [consignes/](consignes/README.md) | Méthode des phases de réalisation. | Une autorisation de commencer une phase non ouverte. |
+| [consignes/](consignes/README.md) | Méthode des phases de réalisation. | L'avancement réel, suivi dans `realisation/`. |
 | [realisation/](realisation/README.md) | État des 14 étapes, exigences proposées et preuves. | Une décision de l'équipe ou un changement de phase. |
 | [historique/](historique/README.md) | Accès ponctuel aux documents historiques conservés. | L'état actuel du produit, du domaine ou des décisions. |
 
@@ -34,4 +34,4 @@ Ce dossier distingue les connaissances sur le domaine, la définition du produit
 
 ## Phase actuelle
 
-Le projet est en **phase d'analyse**. La définition du produit et les décisions structurantes sont en cours de clarification. Les consignes DEV, Docker et Metrics décrivent les phases futures ; elles ne signifient pas que l'implémentation a commencé.
+Le projet est en **phase de réalisation**. L'application est dans un autre dépôt, [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) ; elle a déjà fait l'objet d'étapes DEV, Docker et Metrics. Ce qui est fait, partiel ou absent est dans [Réalisation](realisation/README.md). La définition du produit garde des questions ouvertes, et elles restent visibles.

@@ -2,7 +2,7 @@
 
 **Statut : état des lieux et propositions, à valider par Hicham, Omar et Nawfel.** Version 0.1, 23 décembre 2026.
 
-> **Contradiction à trancher.** Le README, `AGENTS.md` et les consignes disent que le projet est en phase ANALYSE et que le développement n'a pas commencé. Or une application existe et tourne dans un autre dépôt, [medical-monitoring](https://github.com/Hicha-m/medical-monitoring). Ce dossier la compare aux consignes. Il ne contient aucun code, ne change pas la phase, et ne vaut pas décision de garder cette application.
+> **Contradiction corrigée le 24 décembre 2026.** Les documents disaient que le développement n'avait pas commencé, alors qu'une application existe et tourne dans un autre dépôt, [medical-monitoring](https://github.com/Hicha-m/medical-monitoring). À la demande de Hicham, ils indiquent maintenant la phase de réalisation ; Omar et Nawfel doivent encore le confirmer. Ce dossier compare l'application aux consignes et ne contient aucun code.
 
 ## Documents
 
@@ -33,11 +33,11 @@
 
 ## Décisions attendues de l'équipe
 
-1. Garder medical-monitoring comme application du projet, et mettre à jour la ligne de phase si oui.
-2. Construire ou non un second service et la supervision transversale avant le 8 janvier 2027. C'est ce qui bloque F-11, F-16 et F-19.
+1. Confirmer à trois que medical-monitoring est l'application du projet. La ligne de phase est à jour depuis le 24 décembre 2026.
+2. Construire ou non un second service et la supervision transversale avant le 8 janvier 2027. C'est ce qui bloque F-11, F-16 et F-19. Hicham a choisi le 23 décembre de rester sur un seul service pour l'instant.
 3. Service de référence : TUT-01 retient la réanimation adulte, l'application simule une unité de soins continus (USC).
 4. Origine et validation des seuils (TUT-11).
-5. Deux patients sur un lit : refuser la nouvelle admission (critère de F-02) ou clore l'ancien séjour (comportement actuel).
+5. Deux patients sur un lit : refuser la nouvelle admission (critère de F-02) ou clore l'ancien séjour (comportement au 23 décembre). Hicham a choisi le 24 décembre de refuser ; le changement est en cours dans l'application.
 
 ## Contexte pour une reprise autonome
 
