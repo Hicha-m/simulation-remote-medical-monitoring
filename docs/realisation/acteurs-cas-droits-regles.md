@@ -62,7 +62,7 @@ Elles ne disent rien de la conduite médicale.
 | RM-07 | Un transfert garde le séjour, les alarmes ouvertes et les places précédentes | DEV-06 |
 | RM-08 | Les droits sont vérifiés par le serveur, et un refus est tracé | DEV-09 |
 | RM-09 | L'heure de mesure, l'heure de réception et l'heure d'écriture restent distinctes | **non respectée** : seule l'heure de mesure est enregistrée |
-| RM-10 | Un lit ne peut pas avoir deux patients | respectée autrement que F-02 : la nouvelle admission clôt l'ancien séjour au lieu d'être refusée |
+| RM-10 | Un lit ne peut pas avoir deux patients | `RegistreSejoursTest.unDeuxiemePatientEstRefuseSurUnLitOccupe` : la deuxième admission attend que le lit soit libéré |
 
 ## 5. Règles médicales
 
