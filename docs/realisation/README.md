@@ -27,7 +27,7 @@
 | 10 Vérification | partiel | `docs/deploiement.md`, section 12 | recette DEV non rejouée dans les conteneurs |
 | 11 Plan de mesure | fait | `docs/bancs/campagnes.md`, scripts versionnés | |
 | 12 Étalonnage | partiel | deux passages par palier, écarts donnés | capacité propre de l'injecteur non mesurée |
-| 13 Campagnes | partiel | MET-01 à 03, 06 à 10 | MET-05 longue durée et MET-12 sous charge (essai de 24 h en cours), MET-11 (une seule centrale) |
+| 13 Campagnes | partiel | MET-01 à 03, MET-05 à 10, MET-12 (24 h à 1 000 patients, le 25 décembre) | MET-11 (une seule centrale) |
 | 14 Analyse | partiel | premier composant limité identifié : l'écran, à 5 000 appareils | graphiques |
 | CI/CD | partiel | tests et recherche de secrets sur chaque pull request ; essai Docker quand sa configuration change | couverture et failles rapportées, sans bloquer ; branche `main` non protégée ; images non publiées par version |
 
