@@ -9,7 +9,7 @@ Projet académique de conception d'un système logiciel de monitorage hospitalie
 - **Échéance de livraison :** 7 janvier 2027.
 - **Contrainte confirmée :** la programmation réseau doit être réalisée en Java ; les autres technologies sont libres.
 
-Le périmètre porte sur le monitorage hospitalier. La réanimation adulte polyvalente est le premier service retenu. La cible fonctionnelle envisagée comprend des centrales locales et une supervision transversale ; la version en cours ne couvre qu'un seul service et une seule centrale. Plusieurs choix fonctionnels restent à arbitrer. Les décisions provisoires sont révisables.
+Le périmètre porte sur le monitorage hospitalier. La réanimation adulte polyvalente est le premier service retenu. La cible fonctionnelle envisagée comprend des centrales locales et une supervision transversale ; la version en cours couvre la réanimation adulte et l'USC avec une seule centrale. Plusieurs choix fonctionnels restent à arbitrer. Les décisions provisoires sont révisables.
 
 ## Commencer ici
 
