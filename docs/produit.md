@@ -39,7 +39,7 @@ Les éléments ci-dessous constituent la baseline consignée dans le cahier de d
 | Communication réseau | La programmation réseau doit être réalisée en Java ; les autres technologies sont libres. | [Informations confirmées par le tuteur](analyse/monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md) |
 | Fonctionnalités | Priorités provisoires F-01 à F-22 ; consulter le cahier de décisions pour les détails et critères. | [Fonctionnalités](analyse/monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md#2-fonctionnalités-attendues--comportements-du-système) |
 
-**Limite importante :** la cible multi-services ne signifie pas que tous les services doivent être entièrement fonctionnels dans la première livraison. Le degré de réalisation du second service de démonstration reste à préciser.
+**Limite importante :** la cible multi-services ne signifie pas que tous les services doivent être entièrement fonctionnels dans la première livraison. Second service de démonstration : Hicham a choisi le 24 décembre 2026 une version simple, avec la réanimation adulte et l'USC suivies par une seule centrale.
 
 ## 5. Fonctionnement attendu
 
@@ -64,7 +64,7 @@ Les détails et justifications sont conservés dans le [dossier métier et médi
 
 ## 7. Architecture et décisions majeures
 
-**Architecture réalisée, à confirmer par l'équipe.** L'application [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) est un seul programme Java : moniteurs simulés en sockets TLS, centrale web, base PostgreSQL. Ses choix sont justifiés dans ses [décisions d'architecture](https://github.com/Hicha-m/medical-monitoring/blob/main/docs/adr/README.md). Elle couvre un seul service, sans supervision transversale.
+**Architecture réalisée, à confirmer par l'équipe.** L'application [medical-monitoring](https://github.com/Hicha-m/medical-monitoring) est un seul programme Java : moniteurs simulés en sockets TLS, centrale web, base PostgreSQL. Ses choix sont justifiés dans ses [décisions d'architecture](https://github.com/Hicha-m/medical-monitoring/blob/main/docs/adr/README.md). Elle couvre deux services, la réanimation adulte et l'USC, suivis par une seule centrale, sans supervision transversale.
 
 La cible fonctionnelle fait apparaître des moniteurs simulés, des centrales locales et une supervision transversale. Pour plusieurs services, la répartition en processus, serveurs et protocoles reste à concevoir à partir des besoins et contraintes.
 

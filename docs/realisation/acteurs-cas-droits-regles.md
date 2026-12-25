@@ -1,6 +1,6 @@
 # Acteurs, cas d'utilisation, droits et règles métier (étape 1)
 
-**Statut : proposition, à valider par Hicham, Omar et Nawfel.** Rien ici n'est une décision. Version 0.1, 23 décembre 2026.
+**Statut : proposition, à valider par Hicham, Omar et Nawfel.** Rien ici n'est une décision. Version 0.2, 25 décembre 2026.
 
 Sources : [cahier de décisions](../analyse/monitorage-hospitalier/13-pilotage-projet/01-questionnaire-tuteur.md) (TUT-01 à TUT-06, F-01 à F-22), [consignes DEV](../consignes/DEV.md) et comportement observé de l'application [medical-monitoring](https://github.com/Hicha-m/medical-monitoring).
 
@@ -10,7 +10,7 @@ Sources : [cahier de décisions](../analyse/monitorage-hospitalier/13-pilotage-p
 |---|---|---|
 | Infirmier ou infirmière | Surveille, acquitte | rôle « infirmier » |
 | Médecin | Surveille, acquitte, règle les seuils, exporte | rôle « médecin », un seul niveau (TUT-06 en cite trois) |
-| Personnel de centrale locale | Suit tous les lits d'un service | pas de rôle propre |
+| Personnel de centrale locale | Suit tous les lits d'un service | pas de rôle propre ; chaque écran peut se filtrer par service |
 | Superviseur transversal | Suit plusieurs services | absent |
 | Biomédical | Suit les équipements, sans acquittement clinique | absent ; une partie est faite par l'administrateur |
 | Administrateur technique | Comptes, appareils, journal d'audit | rôle « administrateur », ne voit aucun patient |
@@ -45,7 +45,7 @@ Sources : [cahier de décisions](../analyse/monitorage-hospitalier/13-pilotage-p
 | Exporter un dossier | non | oui | non | aucun |
 | Affecter patient, lit, moniteur | non | non | non | fait par le SIH simulé seulement |
 | Gérer comptes et appareils, lire l'audit | non | non | oui | le biomédical n'a pas de rôle |
-| Voir plusieurs services | sans objet | sans objet | non | supervision transversale absente |
+| Voir plusieurs services | oui | oui | non | aucun droit par service, supervision transversale absente |
 
 ## 4. Règles logicielles
 
@@ -66,4 +66,4 @@ Elles ne disent rien de la conduite médicale.
 
 ## 5. Règles médicales
 
-Aucun seuil n'est proposé ici. Ceux de l'application viennent de fiches-ide.fr et de NEWS2, avec des adaptations par pathologie, et n'ont été validés par **aucun professionnel de santé**. TUT-07 (paramètres) et TUT-11 (origine et validation des seuils) restent ouverts.
+Aucun seuil n'est proposé ici. Ceux de l'application viennent surtout de fiches-ide.fr et de NEWS2, avec des adaptations par pathologie dont l'origine est donnée une par une ([seuils.md](https://github.com/Hicha-m/medical-monitoring/blob/main/docs/seuils.md)) : source, adaptation ou choix de l'équipe. Ils n'ont été validés par **aucun professionnel de santé**. TUT-07 (paramètres) et TUT-11 (origine et validation des seuils) restent ouverts.
